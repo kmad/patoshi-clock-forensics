@@ -1,0 +1,16 @@
+height,lane,extraNonce,hdr79,is_anchor_ge64,in_lopp_bensig,in_grogan_main,spent_2026,in_spanning_paths,spanning_paths_total,required_across_ALL_spanning_paths,in_longest_wide_paths,longest_wide_paths_total,competing_outside_stock_witnesses,has_competing_stock_track
+30143,2,7,87,True,True,True,False,540,540,True,2,2,[],False
+30152,0,27,48,False,False,True,False,540,540,True,2,2,[30131],True
+30156,0,34,66,True,False,True,False,360,540,False,2,2,[30131],True
+30162,0,37,168,True,False,True,False,360,540,False,2,2,[],False
+30166,0,38,188,True,False,True,False,540,540,True,2,2,[],False
+30167,0,56,2,False,False,False,True,0,540,False,0,2,"[30139, 30140, 30141, 30145, 30151, 30172, 30191]",True
+30169,2,113,10,False,True,False,True,0,540,False,0,2,"[30144, 30146, 30147, 30176, 30179, 30199]",True
+30177,0,55,164,True,False,True,False,540,540,True,2,2,[],False
+30181,0,85,186,True,False,True,False,360,540,False,2,2,[],False
+30183,2,91,47,False,False,True,False,360,540,False,2,2,"[30185, 30192, 30195, 30200, 30210]",True
+30189,2,92,175,True,False,True,False,540,540,True,2,2,[],False
+30196,0,105,143,True,False,True,False,270,540,False,2,2,"[30185, 30192, 30195, 30200, 30210]",True
+30198,0,113,179,True,False,True,False,540,540,True,2,2,[],False
+30211,2,117,151,True,False,True,False,540,540,True,2,2,"[30185, 30192, 30195, 30200, 30210]",True
+30218,0,137,96,True,True,True,False,360,540,False,2,2,[],False

@@ -1,0 +1,61 @@
+{
+  "original": {
+    "primary": {
+      "all": {
+        "difference": 35,
+        "numerator": 1921121770,
+        "denominator": 140737488355328,
+        "p": 1.365039118184086e-05
+      },
+      "leave_one_out_range": [
+        1.7761047104158934e-06,
+        2.690339047717316e-05
+      ],
+      "paired_signs": {
+        "difference": 31,
+        "numerator": 389816215,
+        "denominator": 140737488355328,
+        "p": 2.769810798497474e-06
+      }
+    },
+    "replication": {
+      "all": {
+        "difference": 38,
+        "numerator": 1,
+        "denominator": 34359738368,
+        "p": 2.9103830456733704e-11
+      },
+      "leave_one_out_range": [
+        2.9103830456733704e-11,
+        5.820766091346741e-11
+      ],
+      "paired_signs": {
+        "difference": 35,
+        "numerator": 1,
+        "denominator": 34359738368,
+        "p": 2.9103830456733704e-11
+      }
+    }
+  },
+  "winning_templates": {
+    "fixed_nonce_mean": 48.82737988233657,
+    "fresh_template_success": 0.1736459397400466,
+    "conditioned_mean": 25.189298264252102,
+    "multi_solution_templates_mean": 23.63808162358808,
+    "conditioned_interval95": [
+      16,
+      36
+    ],
+    "lower_tail": 0.1797872576876766
+  },
+  "planned": {
+    "eligible": 267,
+    "expected_per_arm": 50.925431423820555,
+    "all_five": 267,
+    "no_intervening": 53,
+    "hashes_if_two_arms": 437452800000,
+    "minutes_5_threads_measured_primary": 76.45551953125,
+    "minutes_6_threads_estimated": 63.62024432809773,
+    "jumps_2_5": 151
+  }
+}

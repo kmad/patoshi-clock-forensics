@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+*.lock
+data/
+extensions/satoshi-bitcoin-ledger/
+extensions/may2010_coin_selection/ranks.csv
+extensions/ledger_crosscheck/discrepancies_0_55000.csv
+extensions/ledger_crosscheck/summary.json

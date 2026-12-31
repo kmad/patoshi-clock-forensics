@@ -1,0 +1,99 @@
+{
+  "complete": true,
+  "n_templates": 1152,
+  "n_hashes": 880803840000,
+  "known_winners": 256,
+  "verified_hits": 371,
+  "primary_pool": 6106,
+  "replication_pool": 1173,
+  "primary": {
+    "pairs": 256,
+    "per_arm_hashes": 209715200000,
+    "uniform_mean": 48.82737994194031,
+    "test": 11,
+    "control": 46,
+    "difference": 35,
+    "test_nonempty": 9,
+    "control_nonempty": 40,
+    "more_control": 39,
+    "more_test": 8,
+    "ties": 209,
+    "rate_ratio": 0.2391304347826087,
+    "poisson_rate_ratio_ci95": [
+      0.11169441543878832,
+      0.46866554964824675
+    ],
+    "difference_histogram": {
+      "-2": 2,
+      "-1": 6,
+      "0": 209,
+      "1": 34,
+      "2": 4,
+      "3": 1
+    },
+    "signflip": {
+      "favorable": 1921121770,
+      "possible": 140737488355328,
+      "p": 1.365039118184086e-05
+    },
+    "sign_only": 2.7698107984974736e-06,
+    "uniform_lower_tail": 7.523411004706991e-11
+  },
+  "replication": {
+    "pairs": 384,
+    "per_arm_hashes": 125829120000,
+    "uniform_mean": 29.296427965164185,
+    "test": 0,
+    "control": 38,
+    "difference": 38,
+    "test_nonempty": 0,
+    "control_nonempty": 35,
+    "more_control": 35,
+    "more_test": 0,
+    "ties": 349,
+    "rate_ratio": 0.0,
+    "poisson_rate_ratio_ci95": [
+      0.0,
+      0.10194387037355854
+    ],
+    "difference_histogram": {
+      "0": 349,
+      "1": 32,
+      "2": 3
+    },
+    "signflip": {
+      "favorable": 1,
+      "possible": 34359738368,
+      "p": 2.9103830456733704e-11
+    },
+    "sign_only": 2.9103830456733704e-11,
+    "uniform_lower_tail": 1.8911370156328387e-13
+  },
+  "real": {
+    "all": {
+      "total": 20,
+      "lower_inner": 18,
+      "lower_pos": 10,
+      "equal_pos": 0,
+      "expected_lower_pos_given_sample": 9.866159454345704
+    },
+    "same": {
+      "total": 1,
+      "lower_inner": 1,
+      "lower_pos": 1,
+      "equal_pos": 0,
+      "expected_lower_pos_given_sample": 0.13097962036132813
+    },
+    "different": {
+      "total": 19,
+      "lower_inner": 17,
+      "lower_pos": 9,
+      "equal_pos": 0,
+      "expected_lower_pos_given_sample": 9.735179833984375
+    },
+    "uniform_alternative_expectation": {
+      "higher_position": 24.50791290726313,
+      "lower_position": 24.3194667366585
+    }
+  }
+}

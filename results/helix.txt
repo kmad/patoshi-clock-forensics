@@ -1,0 +1,14 @@
+458 2 1073741824 401 518
+ from   to  step  residual_s  forced  in_window
+ 1421 1429     3      2826.7   False      False
+ 1423 1429     5      2150.5   False      False
+ 1424 1429     2      1654.8   False      False
+ 1792 1795    17      2281.3    True      False
+{'k': 0} 28 8053063680 394
+{'k': 10} 2 1073741824 401
+{'k': 11} 2 1073741824 401
+{'k': 12} 4 1073741824 401
+{'lower': 300, 'upper': 1500} 2 1073741824 401
+{'lower': 295, 'upper': 1505} 2 1073741824 401
+{'maxstep': 40} 2 268435456 405
+Other circular shifts with as few misses 0 of 456 shuffles 0 of 9999

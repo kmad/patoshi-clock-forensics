@@ -1,0 +1,12 @@
+height,label,hdr79,anchor,spent_2026,hl,hr,de_l,de_r,R_l,R_r,R_bypass,clock_ok,floor_fail,ceil_fail,mono_fail,bypass_ok,edge_only
+17902,PATOSHI_HIGH,108,True,False,17901,17904,4,3,1735.6,100.7,1836.3,False,True,False,False,True,False
+17904,PATOSHI_HIGH,4,False,True,17902,17905,3,0,100.7,806.0,906.7,False,True,False,True,True,False
+20448,PATOSHI_HIGH,3,False,True,20446,20449,2,2,1768.8,290.8,2059.6,False,True,False,False,True,False
+20449,PATOSHI_HIGH,222,True,False,20448,20451,2,31,290.8,1023.9,1314.7,False,True,False,False,True,False
+24503,PATOSHI_HIGH,204,True,False,24501,24504,10,7,2057.0,-12.7,2044.3,False,True,False,False,True,False
+24504,PATOSHI_MED,3,False,True,24503,24510,7,2,-12.7,7190.8,7178.1,False,True,False,False,True,False
+25596,PATOSHI_HIGH,118,True,False,25594,25599,13,2,-26.3,1837.8,1811.5,False,True,False,False,True,False
+26253,PATOSHI_HIGH,70,True,True,26252,26254,31,-14,3227.9,738.4,3966.3,False,False,False,True,True,False
+26679,PATOSHI_HIGH,4,False,True,26677,26680,0,4,3222.0,494.6,3716.6,False,False,False,True,True,False
+48438,PATOSHI_MED,21,False,True,48434,48441,35,357,1750.5,-1346.7,403.8,False,True,False,False,True,False
+48441,PATOSHI_MED,31,False,False,48438,48444,357,15,-1346.7,4965.5,3618.8,False,True,False,False,True,False

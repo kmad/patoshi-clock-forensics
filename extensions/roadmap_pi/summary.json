@@ -1,0 +1,3776 @@
+{
+  "meta": {
+    "range": "heights 0..70000 (70,001 blocks)",
+    "read_only_inputs": [
+      "data/blocks_0_70000.csv",
+      "data/lopp.php",
+      "results/late_candidates.csv",
+      "review/late_368.csv",
+      "extensions/satoshi-bitcoin-ledger/data/satoshi_blocks_master.csv.gz",
+      "extensions/satoshi-bitcoin-ledger/data/spent_rewards_audit.csv"
+    ],
+    "patoshi_definitions": {
+      "patoshi_core_for_taxonomy": 22544,
+      "pat_lopp_late_for_restart_primary": 22325,
+      "grogan_main": 22368,
+      "pat_union_with_grogan_ledger": 22555,
+      "run_0704_heights": [
+        30150,
+        30169,
+        30178,
+        30250
+      ],
+      "nonpat_blocks": 47457
+    },
+    "hashrate_formula": "((dExtraNonce - 1) * 2^32 + nonce_later) / dt / 1e6, matching src/pizza.py"
+  },
+  "taxonomy": {
+    "species_descriptions": {
+      "patoshi_core": "Restricted Patoshi lanes 0/2/3/4/5 (b76 band), b79 uniform, 11.1 s ExtraNonce timing, 22,544 blocks",
+      "run_0704": "Known Dec 2009 external collision (4 blocks: 30150,30169,30178,30250), lane-lookalike b76 but low b79",
+      "stock_low_b79": "Non-Patoshi uniform-lane blocks with low outer nonce byte b79 (median ~6), broad 0..70,000",
+      "high_outer_nonce_fast_runs": "Post-54,317 coherent runs at ~15-18 MH/s with elevated b79>=128 (29 runs, 94 blocks)",
+      "low_b79_burst_65500_68500": "Fast low-b79 burst regime (b79=0 in 48.8%, median interblock ~80-110s)"
+    },
+    "cohorts": {
+      "patoshi_core": {
+        "description": "Patoshi reference (Lopp \u222a late blind/timed \u222a Grogan main, minus RUN_0704)",
+        "n": 22544,
+        "height_min": 1,
+        "height_max": 54316,
+        "utc_first": "2009-01-09 02:54:25 UTC",
+        "utc_last": "2010-05-03 13:17:07 UTC",
+        "byte_stats": {
+          "n": 22544,
+          "b76_patoshi_band_fraction": 1.0,
+          "lane_top_share": 0.288281,
+          "lane_entropy_bits": 2.2574,
+          "lane_chi2_vs_uniform": 110140.544,
+          "b79_quantiles": [
+            0,
+            25,
+            63,
+            126,
+            190,
+            229,
+            253,
+            255
+          ],
+          "b79_mean": 126.745,
+          "b79_zero_pct": 0.497,
+          "b79_le3_pct": 1.796,
+          "b79_ge128_pct": 49.552,
+          "b77_max_bin_share": 0.00492,
+          "b78_max_bin_share": 0.00515
+        },
+        "diurnal": {
+          "n": 22544,
+          "utc_hour_counts": [
+            923,
+            924,
+            946,
+            970,
+            969,
+            941,
+            949,
+            949,
+            921,
+            910,
+            929,
+            936,
+            914,
+            891,
+            932,
+            928,
+            950,
+            951,
+            988,
+            949,
+            934,
+            949,
+            940,
+            951
+          ],
+          "utc_hour_chi2_uniform": 10.647,
+          "utc_hour_p_uniform": 0.986507023767425,
+          "utc_hour_peak": 18,
+          "utc_hour_trough": 13,
+          "dow_counts_mon0": [
+            3299,
+            3276,
+            3243,
+            3269,
+            3190,
+            3063,
+            3204
+          ],
+          "dow_chi2_uniform": 11.833,
+          "dow_p_uniform": 0.06579469160707929,
+          "dow_peak_mon0": 0
+        },
+        "median_extranonce": 1113.0,
+        "median_interblock_seconds": 1210.0,
+        "median_difficulty": 1.0
+      },
+      "run_0704": {
+        "description": "Known Dec 2009 external collision RUN_0704 from spent_rewards_audit.csv",
+        "n": 4,
+        "height_min": 30150,
+        "height_max": 30250,
+        "utc_first": "2009-12-17 21:25:38 UTC",
+        "utc_last": "2009-12-18 10:48:20 UTC",
+        "byte_stats": {
+          "n": 4,
+          "b76_patoshi_band_fraction": 1.0,
+          "lane_top_share": 0.25,
+          "lane_entropy_bits": 2.0,
+          "lane_chi2_vs_uniform": 23.0,
+          "b79_quantiles": [
+            1,
+            3,
+            7,
+            16,
+            22,
+            22,
+            22,
+            23
+          ],
+          "b79_mean": 14.0,
+          "b79_zero_pct": 0.0,
+          "b79_le3_pct": 25.0,
+          "b79_ge128_pct": 0.0,
+          "b77_max_bin_share": 0.25,
+          "b78_max_bin_share": 0.25
+        },
+        "diurnal": {
+          "n": 4,
+          "utc_hour_counts": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "utc_hour_chi2_uniform": 20.0,
+          "utc_hour_p_uniform": 0.6419117918153344,
+          "utc_hour_peak": 0,
+          "utc_hour_trough": 1,
+          "dow_counts_mon0": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "dow_chi2_uniform": 10.0,
+          "dow_p_uniform": 0.12465201948308113,
+          "dow_peak_mon0": 3
+        },
+        "median_extranonce": 118.0,
+        "median_interblock_seconds": 9156.0,
+        "median_difficulty": 1.0
+      },
+      "nonpat_all": {
+        "description": "All blocks outside patoshi_core (includes RUN_0704)",
+        "n": 47457,
+        "height_min": 0,
+        "height_max": 70000,
+        "utc_first": "2009-01-03 18:15:05 UTC",
+        "utc_last": "2010-07-24 15:50:42 UTC",
+        "byte_stats": {
+          "n": 47457,
+          "b76_patoshi_band_fraction": 0.19584,
+          "lane_top_share": 0.039383,
+          "lane_entropy_bits": 4.7289,
+          "lane_chi2_vs_uniform": 1170.478,
+          "b79_quantiles": [
+            0,
+            0,
+            2,
+            6,
+            13,
+            27,
+            177,
+            255
+          ],
+          "b79_mean": 13.297,
+          "b79_zero_pct": 13.206,
+          "b79_le3_pct": 38.462,
+          "b79_ge128_pct": 1.692,
+          "b77_max_bin_share": 0.00464,
+          "b78_max_bin_share": 0.00487
+        },
+        "diurnal": {
+          "n": 47457,
+          "utc_hour_counts": [
+            1977,
+            1991,
+            1983,
+            1920,
+            2014,
+            2020,
+            1955,
+            1902,
+            1944,
+            1918,
+            1889,
+            2016,
+            1953,
+            1975,
+            2002,
+            2036,
+            1940,
+            2007,
+            2016,
+            2079,
+            1917,
+            2033,
+            1954,
+            2016
+          ],
+          "utc_hour_chi2_uniform": 27.463,
+          "utc_hour_p_uniform": 0.23675162131550287,
+          "utc_hour_peak": 19,
+          "utc_hour_trough": 10,
+          "dow_counts_mon0": [
+            6880,
+            6995,
+            6927,
+            6841,
+            6682,
+            6588,
+            6544
+          ],
+          "dow_chi2_uniform": 27.099,
+          "dow_p_uniform": 0.00013876888944164278,
+          "dow_peak_mon0": 1
+        },
+        "median_extranonce": 268.0,
+        "median_interblock_seconds": 445.5,
+        "median_difficulty": 4.531081750070693
+      },
+      "nonpat_0_54316": {
+        "description": "Non-Patoshi blocks during the 16-month Patoshi era",
+        "n": 31773,
+        "height_min": 0,
+        "height_max": 54315,
+        "utc_first": "2009-01-03 18:15:05 UTC",
+        "utc_last": "2010-05-03 13:00:02 UTC",
+        "byte_stats": {
+          "n": 31773,
+          "b76_patoshi_band_fraction": 0.195197,
+          "lane_top_share": 0.040191,
+          "lane_entropy_bits": 4.7296,
+          "lane_chi2_vs_uniform": 770.775,
+          "b79_quantiles": [
+            0,
+            0,
+            2,
+            6,
+            14,
+            25,
+            68,
+            253
+          ],
+          "b79_mean": 10.606,
+          "b79_zero_pct": 10.352,
+          "b79_le3_pct": 34.687,
+          "b79_ge128_pct": 0.233,
+          "b77_max_bin_share": 0.00494,
+          "b78_max_bin_share": 0.00482
+        },
+        "diurnal": {
+          "n": 31773,
+          "utc_hour_counts": [
+            1334,
+            1349,
+            1331,
+            1308,
+            1339,
+            1339,
+            1294,
+            1219,
+            1273,
+            1273,
+            1277,
+            1335,
+            1305,
+            1315,
+            1346,
+            1299,
+            1330,
+            1380,
+            1355,
+            1362,
+            1292,
+            1408,
+            1328,
+            1382
+          ],
+          "utc_hour_chi2_uniform": 29.855,
+          "utc_hour_p_uniform": 0.15360209595642504,
+          "utc_hour_peak": 21,
+          "utc_hour_trough": 7,
+          "dow_counts_mon0": [
+            4587,
+            4524,
+            4509,
+            4380,
+            4370,
+            4675,
+            4728
+          ],
+          "dow_chi2_uniform": 24.562,
+          "dow_p_uniform": 0.00041140754937007973,
+          "dow_peak_mon0": 6
+        },
+        "median_extranonce": 216.0,
+        "median_interblock_seconds": 562.0,
+        "median_difficulty": 1.305062131591525
+      },
+      "nonpat_54317_70000": {
+        "description": "Non-Patoshi blocks in the out-of-sample tail 54,317..70,000",
+        "n": 15684,
+        "height_min": 54317,
+        "height_max": 70000,
+        "utc_first": "2010-05-03 13:21:44 UTC",
+        "utc_last": "2010-07-24 15:50:42 UTC",
+        "byte_stats": {
+          "n": 15684,
+          "b76_patoshi_band_fraction": 0.197144,
+          "lane_top_share": 0.04036,
+          "lane_entropy_bits": 4.7266,
+          "lane_chi2_vs_uniform": 416.594,
+          "b79_quantiles": [
+            0,
+            0,
+            1,
+            4,
+            13,
+            40,
+            229,
+            255
+          ],
+          "b79_mean": 18.749,
+          "b79_zero_pct": 18.988,
+          "b79_le3_pct": 46.111,
+          "b79_ge128_pct": 4.648,
+          "b77_max_bin_share": 0.00574,
+          "b78_max_bin_share": 0.00612
+        },
+        "diurnal": {
+          "n": 15684,
+          "utc_hour_counts": [
+            643,
+            642,
+            652,
+            612,
+            675,
+            681,
+            661,
+            683,
+            671,
+            645,
+            612,
+            681,
+            648,
+            660,
+            656,
+            737,
+            610,
+            627,
+            661,
+            717,
+            625,
+            625,
+            626,
+            634
+          ],
+          "utc_hour_chi2_uniform": 35.905,
+          "utc_hour_p_uniform": 0.04218215574258044,
+          "utc_hour_peak": 15,
+          "utc_hour_trough": 16,
+          "dow_counts_mon0": [
+            2293,
+            2471,
+            2418,
+            2461,
+            2312,
+            1913,
+            1816
+          ],
+          "dow_chi2_uniform": 191.282,
+          "dow_p_uniform": 0.0,
+          "dow_peak_mon0": 1
+        },
+        "median_extranonce": 453.0,
+        "median_interblock_seconds": 279.0,
+        "median_difficulty": 17.38148815814011
+      },
+      "nonpat_0_20000": {
+        "description": "Early non-Patoshi era 0..19,999",
+        "n": 5157,
+        "height_min": 0,
+        "height_max": 19998,
+        "utc_first": "2009-01-03 18:15:05 UTC",
+        "utc_last": "2009-07-22 19:17:25 UTC",
+        "byte_stats": {
+          "n": 5157,
+          "b76_patoshi_band_fraction": 0.195075,
+          "lane_top_share": 0.041497,
+          "lane_entropy_bits": 4.7281,
+          "lane_chi2_vs_uniform": 135.853,
+          "b79_quantiles": [
+            0,
+            0,
+            2,
+            5,
+            11,
+            19,
+            52,
+            223
+          ],
+          "b79_mean": 8.661,
+          "b79_zero_pct": 10.335,
+          "b79_le3_pct": 36.882,
+          "b79_ge128_pct": 0.252,
+          "b77_max_bin_share": 0.0064,
+          "b78_max_bin_share": 0.00659
+        },
+        "diurnal": {
+          "n": 5157,
+          "utc_hour_counts": [
+            250,
+            204,
+            240,
+            195,
+            219,
+            224,
+            215,
+            202,
+            212,
+            202,
+            201,
+            220,
+            230,
+            222,
+            202,
+            196,
+            240,
+            223,
+            227,
+            206,
+            193,
+            195,
+            209,
+            230
+          ],
+          "utc_hour_chi2_uniform": 27.451,
+          "utc_hour_p_uniform": 0.23723902331729407,
+          "utc_hour_peak": 0,
+          "utc_hour_trough": 20,
+          "dow_counts_mon0": [
+            750,
+            711,
+            756,
+            743,
+            721,
+            725,
+            751
+          ],
+          "dow_chi2_uniform": 2.494,
+          "dow_p_uniform": 0.8691289808346554,
+          "dow_peak_mon0": 2
+        },
+        "median_extranonce": 252.0,
+        "median_interblock_seconds": 2039.0,
+        "median_difficulty": 1.0
+      },
+      "nonpat_20000_54316": {
+        "description": "Mid non-Patoshi era 20,000..54,316",
+        "n": 26616,
+        "height_min": 20001,
+        "height_max": 54315,
+        "utc_first": "2009-07-22 19:39:28 UTC",
+        "utc_last": "2010-05-03 13:00:02 UTC",
+        "byte_stats": {
+          "n": 26616,
+          "b76_patoshi_band_fraction": 0.195221,
+          "lane_top_share": 0.040314,
+          "lane_entropy_bits": 4.7295,
+          "lane_chi2_vs_uniform": 649.494,
+          "b79_quantiles": [
+            0,
+            0,
+            2,
+            6,
+            14,
+            26,
+            69,
+            253
+          ],
+          "b79_mean": 10.982,
+          "b79_zero_pct": 10.355,
+          "b79_le3_pct": 34.261,
+          "b79_ge128_pct": 0.229,
+          "b77_max_bin_share": 0.00496,
+          "b78_max_bin_share": 0.00507
+        },
+        "diurnal": {
+          "n": 26616,
+          "utc_hour_counts": [
+            1084,
+            1145,
+            1091,
+            1113,
+            1120,
+            1115,
+            1079,
+            1017,
+            1061,
+            1071,
+            1076,
+            1115,
+            1075,
+            1093,
+            1144,
+            1103,
+            1090,
+            1157,
+            1128,
+            1156,
+            1099,
+            1213,
+            1119,
+            1152
+          ],
+          "utc_hour_chi2_uniform": 33.749,
+          "utc_hour_p_uniform": 0.06887073222969231,
+          "utc_hour_peak": 21,
+          "utc_hour_trough": 7,
+          "dow_counts_mon0": [
+            3837,
+            3813,
+            3753,
+            3637,
+            3649,
+            3950,
+            3977
+          ],
+          "dow_chi2_uniform": 28.117,
+          "dow_p_uniform": 8.930744546886693e-05,
+          "dow_peak_mon0": 6
+        },
+        "median_extranonce": 208.5,
+        "median_interblock_seconds": 468.0,
+        "median_difficulty": 1.818648536145414
+      },
+      "nonpat_54317_65500": {
+        "description": "Post-Patoshi pre-burst era 54,317..65,499",
+        "n": 11183,
+        "height_min": 54317,
+        "height_max": 65499,
+        "utc_first": "2010-05-03 13:21:44 UTC",
+        "utc_last": "2010-07-11 17:44:15 UTC",
+        "byte_stats": {
+          "n": 11183,
+          "b76_patoshi_band_fraction": 0.197443,
+          "lane_top_share": 0.040776,
+          "lane_entropy_bits": 4.7245,
+          "lane_chi2_vs_uniform": 317.79,
+          "b79_quantiles": [
+            0,
+            0,
+            2,
+            7,
+            17,
+            64,
+            234,
+            255
+          ],
+          "b79_mean": 23.696,
+          "b79_zero_pct": 11.231,
+          "b79_le3_pct": 34.222,
+          "b79_ge128_pct": 6.009,
+          "b77_max_bin_share": 0.00599,
+          "b78_max_bin_share": 0.00599
+        },
+        "diurnal": {
+          "n": 11183,
+          "utc_hour_counts": [
+            465,
+            467,
+            467,
+            415,
+            468,
+            496,
+            451,
+            467,
+            470,
+            438,
+            452,
+            459,
+            454,
+            471,
+            459,
+            545,
+            449,
+            479,
+            489,
+            501,
+            460,
+            457,
+            461,
+            443
+          ],
+          "utc_hour_chi2_uniform": 30.305,
+          "utc_hour_p_uniform": 0.1408394990017453,
+          "utc_hour_peak": 15,
+          "utc_hour_trough": 3,
+          "dow_counts_mon0": [
+            1460,
+            1598,
+            1633,
+            1661,
+            1613,
+            1623,
+            1595
+          ],
+          "dow_chi2_uniform": 15.709,
+          "dow_p_uniform": 0.01540610663927855,
+          "dow_peak_mon0": 3
+        },
+        "median_extranonce": 351.0,
+        "median_interblock_seconds": 370.0,
+        "median_difficulty": 16.61907875185736
+      },
+      "low_b79_burst_65500_68500": {
+        "description": "Low-b79 burst regime 65,500..68,499",
+        "n": 3000,
+        "height_min": 65500,
+        "height_max": 68499,
+        "utc_first": "2010-07-11 18:02:36 UTC",
+        "utc_last": "2010-07-16 14:58:20 UTC",
+        "byte_stats": {
+          "n": 3000,
+          "b76_patoshi_band_fraction": 0.197,
+          "lane_top_share": 0.045,
+          "lane_entropy_bits": 4.7287,
+          "lane_chi2_vs_uniform": 82.788,
+          "b79_quantiles": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            4,
+            72,
+            238
+          ],
+          "b79_mean": 3.199,
+          "b79_zero_pct": 48.833,
+          "b79_le3_pct": 88.333,
+          "b79_ge128_pct": 0.5,
+          "b77_max_bin_share": 0.00767,
+          "b78_max_bin_share": 0.00867
+        },
+        "diurnal": {
+          "n": 3000,
+          "utc_hour_counts": [
+            123,
+            109,
+            124,
+            134,
+            144,
+            124,
+            141,
+            150,
+            135,
+            140,
+            103,
+            155,
+            137,
+            124,
+            144,
+            101,
+            106,
+            103,
+            113,
+            132,
+            112,
+            112,
+            111,
+            123
+          ],
+          "utc_hour_chi2_uniform": 47.616,
+          "utc_hour_p_uniform": 0.001872849098310314,
+          "utc_hour_peak": 11,
+          "utc_hour_trough": 15,
+          "dow_counts_mon0": [
+            659,
+            692,
+            578,
+            624,
+            398,
+            0,
+            49
+          ],
+          "dow_chi2_uniform": 1193.957,
+          "dow_p_uniform": 0.0,
+          "dow_peak_mon0": 1
+        },
+        "median_extranonce": 736.5,
+        "median_interblock_seconds": 99.0,
+        "median_difficulty": 45.38582234101263
+      },
+      "nonpat_68500_70000": {
+        "description": "Post-burst tail 68,500..70,000",
+        "n": 1501,
+        "height_min": 68500,
+        "height_max": 70000,
+        "utc_first": "2010-07-16 15:00:18 UTC",
+        "utc_last": "2010-07-24 15:50:42 UTC",
+        "byte_stats": {
+          "n": 1501,
+          "b76_patoshi_band_fraction": 0.195203,
+          "lane_top_share": 0.047302,
+          "lane_entropy_bits": 4.7145,
+          "lane_chi2_vs_uniform": 63.795,
+          "b79_quantiles": [
+            0,
+            0,
+            1,
+            3,
+            9,
+            22,
+            215,
+            255
+          ],
+          "b79_mean": 12.97,
+          "b79_zero_pct": 17.122,
+          "b79_le3_pct": 50.3,
+          "b79_ge128_pct": 2.798,
+          "b77_max_bin_share": 0.00799,
+          "b78_max_bin_share": 0.00999
+        },
+        "diurnal": {
+          "n": 1501,
+          "utc_hour_counts": [
+            55,
+            66,
+            61,
+            63,
+            63,
+            61,
+            69,
+            66,
+            66,
+            67,
+            57,
+            67,
+            57,
+            65,
+            53,
+            91,
+            55,
+            45,
+            59,
+            84,
+            53,
+            56,
+            54,
+            68
+          ],
+          "utc_hour_chi2_uniform": 35.528,
+          "utc_hour_p_uniform": 0.0460636866351688,
+          "utc_hour_peak": 15,
+          "utc_hour_trough": 17,
+          "dow_counts_mon0": [
+            174,
+            181,
+            207,
+            176,
+            301,
+            290,
+            172
+          ],
+          "dow_chi2_uniform": 89.959,
+          "dow_p_uniform": 0.0,
+          "dow_peak_mon0": 4
+        },
+        "median_extranonce": 835.0,
+        "median_interblock_seconds": 323.0,
+        "median_difficulty": 181.5432893640505
+      },
+      "high_b79_54317_65000": {
+        "description": "High outer-byte non-Patoshi blocks 54,317..64,999 with b79>=128",
+        "n": 645,
+        "height_min": 54355,
+        "height_max": 64998,
+        "utc_first": "2010-05-03 21:28:50 UTC",
+        "utc_last": "2010-07-09 03:17:49 UTC",
+        "byte_stats": {
+          "n": 645,
+          "b76_patoshi_band_fraction": 0.182946,
+          "lane_top_share": 0.049612,
+          "lane_entropy_bits": 4.7058,
+          "lane_chi2_vs_uniform": 37.367,
+          "b79_quantiles": [
+            128,
+            141,
+            161,
+            192,
+            225,
+            242,
+            254,
+            255
+          ],
+          "b79_mean": 192.313,
+          "b79_zero_pct": 0.0,
+          "b79_le3_pct": 0.0,
+          "b79_ge128_pct": 100.0,
+          "b77_max_bin_share": 0.0124,
+          "b78_max_bin_share": 0.0155
+        },
+        "diurnal": {
+          "n": 645,
+          "utc_hour_counts": [
+            22,
+            22,
+            26,
+            23,
+            25,
+            31,
+            28,
+            30,
+            24,
+            32,
+            26,
+            31,
+            39,
+            29,
+            26,
+            30,
+            21,
+            25,
+            29,
+            23,
+            23,
+            28,
+            23,
+            29
+          ],
+          "utc_hour_chi2_uniform": 14.981,
+          "utc_hour_p_uniform": 0.8952991512674188,
+          "utc_hour_peak": 12,
+          "utc_hour_trough": 16,
+          "dow_counts_mon0": [
+            101,
+            111,
+            102,
+            85,
+            78,
+            85,
+            83
+          ],
+          "dow_chi2_uniform": 9.95,
+          "dow_p_uniform": 0.12675691359710028,
+          "dow_peak_mon0": 1
+        },
+        "median_extranonce": 120.0,
+        "median_interblock_seconds": 5436.5,
+        "median_difficulty": 16.61907875185736
+      }
+    },
+    "nonce_low_bit_alignment": {
+      "nonpat_all": {
+        "mod2": {
+          "chi2": 0.48,
+          "p_uniform": 0.4882158436848907
+        },
+        "mod4": {
+          "chi2": 2.817,
+          "p_uniform": 0.42069307893060937
+        },
+        "mod8": {
+          "chi2": 7.031,
+          "p_uniform": 0.4256574878404725
+        },
+        "mod16": {
+          "chi2": 25.916,
+          "p_uniform": 0.038913248220390106
+        }
+      },
+      "nonpat_54317_70000": {
+        "mod2": {
+          "chi2": 0.002,
+          "p_uniform": 0.961788263107199
+        },
+        "mod4": {
+          "chi2": 0.273,
+          "p_uniform": 0.9650438830548841
+        },
+        "mod8": {
+          "chi2": 2.038,
+          "p_uniform": 0.9576926722993871
+        },
+        "mod16": {
+          "chi2": 11.465,
+          "p_uniform": 0.7189564967278779
+        }
+      },
+      "low_b79_burst_65500_68500": {
+        "mod2": {
+          "chi2": 4.485,
+          "p_uniform": 0.03418687901967821
+        },
+        "mod4": {
+          "chi2": 4.624,
+          "p_uniform": 0.20149288220956008
+        },
+        "mod8": {
+          "chi2": 12.117,
+          "p_uniform": 0.09676572475686052
+        },
+        "mod16": {
+          "chi2": 25.899,
+          "p_uniform": 0.03910137084210674
+        }
+      }
+    },
+    "regime_comparison_around_65500": {
+      "pre_64000_65499": {
+        "height_start": 64000,
+        "height_end": 65499,
+        "n": 1500,
+        "utc_start": "2010-07-03 06:24:28 UTC",
+        "utc_end": "2010-07-11 17:44:15 UTC",
+        "b79_zero_pct": 11.533,
+        "b79_le3_pct": 33.133,
+        "b79_median": 7.0,
+        "median_interblock_seconds": 348.0,
+        "median_extranonce": 335.0,
+        "median_difficulty": 23.50125722290317
+      },
+      "burst_65500_68499": {
+        "height_start": 65500,
+        "height_end": 68499,
+        "n": 3000,
+        "utc_start": "2010-07-11 18:02:36 UTC",
+        "utc_end": "2010-07-16 14:58:20 UTC",
+        "b79_zero_pct": 48.833,
+        "b79_le3_pct": 88.333,
+        "b79_median": 1.0,
+        "median_interblock_seconds": 99.0,
+        "median_extranonce": 736.5,
+        "median_difficulty": 45.38582234101263
+      },
+      "post_68500_70000": {
+        "height_start": 68500,
+        "height_end": 70000,
+        "n": 1501,
+        "utc_start": "2010-07-16 15:00:18 UTC",
+        "utc_end": "2010-07-24 15:50:42 UTC",
+        "b79_zero_pct": 17.122,
+        "b79_le3_pct": 50.3,
+        "b79_median": 3.0,
+        "median_interblock_seconds": 323.0,
+        "median_extranonce": 835.0,
+        "median_difficulty": 181.5432893640505
+      }
+    },
+    "streak_detection": {
+      "method": "maximal runs in height-ordered non-Patoshi subsequence with 0<dExtraNonce<=step_max, 0<=dt<=time_max, dh<=height_max, min_len=3; local null permutes ExtraNonce within 2016-height bins (200 draws)",
+      "results": {
+        "all_0_70000": {
+          "primary_strict": {
+            "runs": 456,
+            "blocks_in_runs": 1486,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 366,
+              "4": 72,
+              "5": 12,
+              "6": 3,
+              "7": 2,
+              "8": 1
+            },
+            "local_null_200": {
+              "mean_runs": 18.735,
+              "sd_runs": 4.267,
+              "max_runs": 29,
+              "mean_blocks": 56.995,
+              "sd_blocks": 12.961,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 437.265,
+              "excess_blocks_over_null_mean": 1429.005
+            }
+          },
+          "medium": {
+            "runs": 879,
+            "blocks_in_runs": 2884,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 693,
+              "4": 143,
+              "5": 30,
+              "6": 9,
+              "7": 3,
+              "8": 1
+            }
+          },
+          "loose": {
+            "runs": 1321,
+            "blocks_in_runs": 4397,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 1013,
+              "4": 226,
+              "5": 57,
+              "6": 17,
+              "7": 3,
+              "8": 1,
+              "9": 2,
+              "10": 2
+            }
+          },
+          "very_loose": {
+            "runs": 4475,
+            "blocks_in_runs": 15307,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 3100,
+              "4": 1004,
+              "5": 278,
+              "6": 63,
+              "7": 23,
+              "8": 3,
+              "9": 2,
+              "10": 2
+            }
+          }
+        },
+        "patoshi_era_0_54316": {
+          "primary_strict": {
+            "runs": 417,
+            "blocks_in_runs": 1362,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 333,
+              "4": 67,
+              "5": 11,
+              "6": 3,
+              "7": 2,
+              "8": 1
+            },
+            "local_null_200": {
+              "mean_runs": 16.245,
+              "sd_runs": 4.009,
+              "max_runs": 30,
+              "mean_blocks": 49.36,
+              "sd_blocks": 12.212,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 400.755,
+              "excess_blocks_over_null_mean": 1312.64
+            }
+          },
+          "medium": {
+            "runs": 785,
+            "blocks_in_runs": 2587,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 611,
+              "4": 133,
+              "5": 29,
+              "6": 8,
+              "7": 3,
+              "8": 1
+            }
+          },
+          "loose": {
+            "runs": 1147,
+            "blocks_in_runs": 3851,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 860,
+              "4": 207,
+              "5": 56,
+              "6": 16,
+              "7": 3,
+              "8": 1,
+              "9": 2,
+              "10": 2
+            }
+          },
+          "very_loose": {
+            "runs": 3473,
+            "blocks_in_runs": 12019,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 2325,
+              "4": 824,
+              "5": 238,
+              "6": 57,
+              "7": 22,
+              "8": 3,
+              "9": 2,
+              "10": 2
+            }
+          }
+        },
+        "post_patoshi_54317_70000": {
+          "primary_strict": {
+            "runs": 39,
+            "blocks_in_runs": 124,
+            "max_run_length": 5,
+            "length_histogram": {
+              "3": 33,
+              "4": 5,
+              "5": 1
+            },
+            "local_null_200": {
+              "mean_runs": 2.53,
+              "sd_runs": 1.568,
+              "max_runs": 7,
+              "mean_blocks": 7.675,
+              "sd_blocks": 4.761,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 36.47,
+              "excess_blocks_over_null_mean": 116.325
+            }
+          },
+          "medium": {
+            "runs": 94,
+            "blocks_in_runs": 297,
+            "max_run_length": 6,
+            "length_histogram": {
+              "3": 82,
+              "4": 10,
+              "5": 1,
+              "6": 1
+            }
+          },
+          "loose": {
+            "runs": 174,
+            "blocks_in_runs": 546,
+            "max_run_length": 6,
+            "length_histogram": {
+              "3": 153,
+              "4": 19,
+              "5": 1,
+              "6": 1
+            }
+          },
+          "very_loose": {
+            "runs": 1002,
+            "blocks_in_runs": 3288,
+            "max_run_length": 7,
+            "length_histogram": {
+              "3": 775,
+              "4": 180,
+              "5": 40,
+              "6": 6,
+              "7": 1
+            }
+          }
+        },
+        "early_0_4999": {
+          "primary_strict": {
+            "runs": 16,
+            "blocks_in_runs": 50,
+            "max_run_length": 4,
+            "length_histogram": {
+              "3": 14,
+              "4": 2
+            },
+            "local_null_200": {
+              "mean_runs": 0.985,
+              "sd_runs": 1.032,
+              "max_runs": 6,
+              "mean_blocks": 2.97,
+              "sd_blocks": 3.137,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 15.015,
+              "excess_blocks_over_null_mean": 47.03
+            }
+          },
+          "medium": {
+            "runs": 33,
+            "blocks_in_runs": 106,
+            "max_run_length": 4,
+            "length_histogram": {
+              "3": 26,
+              "4": 7
+            }
+          },
+          "loose": {
+            "runs": 55,
+            "blocks_in_runs": 182,
+            "max_run_length": 5,
+            "length_histogram": {
+              "3": 41,
+              "4": 11,
+              "5": 3
+            }
+          },
+          "very_loose": {
+            "runs": 128,
+            "blocks_in_runs": 449,
+            "max_run_length": 7,
+            "length_histogram": {
+              "3": 81,
+              "4": 34,
+              "5": 10,
+              "6": 1,
+              "7": 2
+            }
+          }
+        },
+        "early_5000_19999": {
+          "primary_strict": {
+            "runs": 113,
+            "blocks_in_runs": 368,
+            "max_run_length": 6,
+            "length_histogram": {
+              "3": 89,
+              "4": 20,
+              "5": 3,
+              "6": 1
+            },
+            "local_null_200": {
+              "mean_runs": 1.105,
+              "sd_runs": 0.966,
+              "max_runs": 4,
+              "mean_blocks": 3.325,
+              "sd_blocks": 2.905,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 111.895,
+              "excess_blocks_over_null_mean": 364.675
+            }
+          },
+          "medium": {
+            "runs": 154,
+            "blocks_in_runs": 518,
+            "max_run_length": 6,
+            "length_histogram": {
+              "3": 112,
+              "4": 31,
+              "5": 8,
+              "6": 3
+            }
+          },
+          "loose": {
+            "runs": 211,
+            "blocks_in_runs": 731,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 145,
+              "4": 42,
+              "5": 18,
+              "6": 5,
+              "8": 1
+            }
+          },
+          "very_loose": {
+            "runs": 506,
+            "blocks_in_runs": 1808,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 308,
+              "4": 130,
+              "5": 51,
+              "6": 11,
+              "7": 5,
+              "8": 1
+            }
+          }
+        },
+        "mid_20000_54316": {
+          "primary_strict": {
+            "runs": 288,
+            "blocks_in_runs": 944,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 230,
+              "4": 45,
+              "5": 8,
+              "6": 2,
+              "7": 2,
+              "8": 1
+            },
+            "local_null_200": {
+              "mean_runs": 14.77,
+              "sd_runs": 3.677,
+              "max_runs": 25,
+              "mean_blocks": 45.01,
+              "sd_blocks": 11.354,
+              "p_runs_ge_observed": 0.0,
+              "excess_runs_over_null_mean": 273.23,
+              "excess_blocks_over_null_mean": 898.99
+            }
+          },
+          "medium": {
+            "runs": 598,
+            "blocks_in_runs": 1963,
+            "max_run_length": 8,
+            "length_histogram": {
+              "3": 473,
+              "4": 95,
+              "5": 21,
+              "6": 5,
+              "7": 3,
+              "8": 1
+            }
+          },
+          "loose": {
+            "runs": 881,
+            "blocks_in_runs": 2938,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 674,
+              "4": 154,
+              "5": 35,
+              "6": 11,
+              "7": 3,
+              "9": 2,
+              "10": 2
+            }
+          },
+          "very_loose": {
+            "runs": 2839,
+            "blocks_in_runs": 9762,
+            "max_run_length": 10,
+            "length_histogram": {
+              "3": 1936,
+              "4": 660,
+              "5": 177,
+              "6": 45,
+              "7": 15,
+              "8": 2,
+              "9": 2,
+              "10": 2
+            }
+          }
+        }
+      },
+      "top_primary_runs": [
+        {
+          "length": 8,
+          "heights": [
+            27799,
+            27800,
+            27802,
+            27803,
+            27804,
+            27805,
+            27806,
+            27807
+          ],
+          "extranonces": [
+            165,
+            166,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ],
+          "lanes": [
+            3,
+            0,
+            16,
+            12,
+            17,
+            8,
+            3,
+            19
+          ],
+          "b79": [
+            13,
+            12,
+            1,
+            43,
+            25,
+            13,
+            0,
+            7
+          ],
+          "dt_seconds": [
+            575,
+            1382,
+            1971,
+            1211,
+            634,
+            15,
+            344
+          ],
+          "pair_rates_mhs": [
+            0.357,
+            3.131,
+            0.367,
+            0.359,
+            0.364,
+            0.358,
+            0.361
+          ],
+          "median_rate_mhs": 0.361,
+          "utc_start": "2009-11-23 00:01:21 UTC",
+          "utc_end": "2009-11-23 01:43:33 UTC"
+        },
+        {
+          "length": 7,
+          "heights": [
+            21439,
+            21440,
+            21441,
+            21442,
+            21443,
+            21444,
+            21445
+          ],
+          "extranonces": [
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30
+          ],
+          "lanes": [
+            23,
+            17,
+            16,
+            4,
+            15,
+            2,
+            15
+          ],
+          "b79": [
+            18,
+            5,
+            169,
+            52,
+            181,
+            10,
+            79
+          ],
+          "dt_seconds": [
+            13552,
+            8792,
+            15828,
+            9308,
+            13849,
+            4114
+          ],
+          "pair_rates_mhs": [
+            0.324,
+            0.324,
+            0.327,
+            0.326,
+            0.323,
+            0.325
+          ],
+          "median_rate_mhs": 0.325,
+          "utc_start": "2009-08-21 23:01:50 UTC",
+          "utc_end": "2009-08-22 17:12:33 UTC"
+        },
+        {
+          "length": 7,
+          "heights": [
+            21459,
+            21460,
+            21461,
+            21462,
+            21463,
+            21464,
+            21465
+          ],
+          "extranonces": [
+            47,
+            48,
+            49,
+            51,
+            53,
+            55,
+            56
+          ],
+          "lanes": [
+            18,
+            20,
+            7,
+            2,
+            9,
+            8,
+            20
+          ],
+          "b79": [
+            203,
+            37,
+            123,
+            0,
+            128,
+            49,
+            69
+          ],
+          "dt_seconds": [
+            1906,
+            6373,
+            13213,
+            19805,
+            15695,
+            3592
+          ],
+          "pair_rates_mhs": [
+            0.326,
+            0.326,
+            0.326,
+            0.326,
+            0.326,
+            0.325
+          ],
+          "median_rate_mhs": 0.326,
+          "utc_start": "2009-08-23 21:22:42 UTC",
+          "utc_end": "2009-08-24 14:12:26 UTC"
+        },
+        {
+          "length": 6,
+          "heights": [
+            8578,
+            8584,
+            8587,
+            8594,
+            8595,
+            8597
+          ],
+          "extranonces": [
+            584,
+            590,
+            593,
+            600,
+            601,
+            603
+          ],
+          "lanes": [
+            12,
+            6,
+            23,
+            17,
+            6,
+            14
+          ],
+          "b79": [
+            7,
+            4,
+            11,
+            0,
+            14,
+            4
+          ],
+          "dt_seconds": [
+            4786,
+            1621,
+            6605,
+            751,
+            500
+          ],
+          "pair_rates_mhs": [
+            4.504,
+            5.415,
+            3.904,
+            0.326,
+            8.747
+          ],
+          "median_rate_mhs": 4.504,
+          "utc_start": "2009-03-24 22:32:25 UTC",
+          "utc_end": "2009-03-25 02:30:08 UTC"
+        },
+        {
+          "length": 6,
+          "heights": [
+            21381,
+            21382,
+            21383,
+            21384,
+            21385,
+            21386
+          ],
+          "extranonces": [
+            249,
+            251,
+            253,
+            254,
+            255,
+            256
+          ],
+          "lanes": [
+            14,
+            5,
+            13,
+            9,
+            22,
+            2
+          ],
+          "b79": [
+            8,
+            125,
+            102,
+            74,
+            218,
+            96
+          ],
+          "dt_seconds": [
+            19624,
+            18517,
+            4081,
+            11292,
+            4998
+          ],
+          "pair_rates_mhs": [
+            0.326,
+            0.325,
+            0.308,
+            0.324,
+            0.324
+          ],
+          "median_rate_mhs": 0.324,
+          "utc_start": "2009-08-18 08:47:00 UTC",
+          "utc_end": "2009-08-19 01:02:12 UTC"
+        },
+        {
+          "length": 6,
+          "heights": [
+            21750,
+            21752,
+            21760,
+            21763,
+            21764,
+            21766
+          ],
+          "extranonces": [
+            164,
+            171,
+            174,
+            177,
+            178,
+            180
+          ],
+          "lanes": [
+            16,
+            12,
+            20,
+            24,
+            11,
+            2
+          ],
+          "b79": [
+            34,
+            6,
+            3,
+            9,
+            9,
+            6
+          ],
+          "dt_seconds": [
+            983,
+            9937,
+            4081,
+            482,
+            1573
+          ],
+          "pair_rates_mhs": [
+            26.321,
+            0.87,
+            2.146,
+            0.326,
+            2.795
+          ],
+          "median_rate_mhs": 2.146,
+          "utc_start": "2009-08-29 22:15:27 UTC",
+          "utc_end": "2009-08-30 02:59:43 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            9160,
+            9170,
+            9176,
+            9177,
+            9178
+          ],
+          "extranonces": [
+            1136,
+            1146,
+            1152,
+            1153,
+            1154
+          ],
+          "lanes": [
+            2,
+            17,
+            18,
+            7,
+            26
+          ],
+          "b79": [
+            14,
+            11,
+            9,
+            16,
+            2
+          ],
+          "dt_seconds": [
+            8232,
+            4399,
+            856,
+            119
+          ],
+          "pair_rates_mhs": [
+            4.719,
+            4.918,
+            0.325,
+            0.325
+          ],
+          "median_rate_mhs": 2.522,
+          "utc_start": "2009-03-30 00:02:33 UTC",
+          "utc_end": "2009-03-30 03:49:19 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            10541,
+            10545,
+            10547,
+            10551,
+            10553
+          ],
+          "extranonces": [
+            991,
+            995,
+            997,
+            1001,
+            1003
+          ],
+          "lanes": [
+            16,
+            14,
+            6,
+            2,
+            6
+          ],
+          "b79": [
+            13,
+            3,
+            4,
+            2,
+            15
+          ],
+          "dt_seconds": [
+            3332,
+            1165,
+            2467,
+            1386
+          ],
+          "pair_rates_mhs": [
+            3.887,
+            3.746,
+            5.237,
+            3.289
+          ],
+          "median_rate_mhs": 3.816,
+          "utc_start": "2009-04-11 08:39:10 UTC",
+          "utc_end": "2009-04-11 10:58:20 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            19624,
+            19627,
+            19629,
+            19631,
+            19636
+          ],
+          "extranonces": [
+            1264,
+            1267,
+            1269,
+            1271,
+            1276
+          ],
+          "lanes": [
+            21,
+            26,
+            16,
+            6,
+            8
+          ],
+          "b79": [
+            20,
+            2,
+            28,
+            12,
+            30
+          ],
+          "dt_seconds": [
+            2427,
+            1960,
+            702,
+            8329
+          ],
+          "pair_rates_mhs": [
+            3.56,
+            2.433,
+            6.405,
+            2.125
+          ],
+          "median_rate_mhs": 2.996,
+          "utc_start": "2009-07-16 06:53:26 UTC",
+          "utc_end": "2009-07-16 10:37:04 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            22205,
+            22208,
+            22210,
+            22213,
+            22216
+          ],
+          "extranonces": [
+            621,
+            624,
+            626,
+            629,
+            632
+          ],
+          "lanes": [
+            16,
+            12,
+            0,
+            24,
+            15
+          ],
+          "b79": [
+            4,
+            19,
+            22,
+            6,
+            49
+          ],
+          "dt_seconds": [
+            3499,
+            2480,
+            2731,
+            4002
+          ],
+          "pair_rates_mhs": [
+            2.55,
+            1.881,
+            3.186,
+            2.352
+          ],
+          "median_rate_mhs": 2.451,
+          "utc_start": "2009-09-04 22:46:37 UTC",
+          "utc_end": "2009-09-05 02:18:29 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            22613,
+            22614,
+            22618,
+            22619,
+            22621
+          ],
+          "extranonces": [
+            34,
+            35,
+            39,
+            40,
+            42
+          ],
+          "lanes": [
+            21,
+            0,
+            5,
+            22,
+            7
+          ],
+          "b79": [
+            6,
+            22,
+            3,
+            16,
+            17
+          ],
+          "dt_seconds": [
+            1155,
+            3996,
+            818,
+            2007
+          ],
+          "pair_rates_mhs": [
+            0.33,
+            3.238,
+            0.33,
+            2.284
+          ],
+          "median_rate_mhs": 1.307,
+          "utc_start": "2009-09-10 21:55:55 UTC",
+          "utc_end": "2009-09-11 00:08:51 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            27020,
+            27021,
+            27023,
+            27024,
+            27025
+          ],
+          "extranonces": [
+            92,
+            94,
+            95,
+            97,
+            98
+          ],
+          "lanes": [
+            12,
+            13,
+            2,
+            11,
+            0
+          ],
+          "b79": [
+            23,
+            49,
+            44,
+            7,
+            10
+          ],
+          "dt_seconds": [
+            2879,
+            3400,
+            429,
+            581
+          ],
+          "pair_rates_mhs": [
+            1.781,
+            0.22,
+            10.298,
+            0.296
+          ],
+          "median_rate_mhs": 1.038,
+          "utc_start": "2009-11-13 23:40:07 UTC",
+          "utc_end": "2009-11-14 01:41:36 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            28731,
+            28732,
+            28733,
+            28734,
+            28735
+          ],
+          "extranonces": [
+            19,
+            27,
+            28,
+            29,
+            30
+          ],
+          "lanes": [
+            6,
+            19,
+            1,
+            11,
+            9
+          ],
+          "b79": [
+            142,
+            1,
+            19,
+            54,
+            59
+          ],
+          "dt_seconds": [
+            54,
+            973,
+            2791,
+            3058
+          ],
+          "pair_rates_mhs": [
+            557.081,
+            0.329,
+            0.33,
+            0.329
+          ],
+          "median_rate_mhs": 0.329,
+          "utc_start": "2009-12-04 23:57:57 UTC",
+          "utc_end": "2009-12-05 01:52:33 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            28786,
+            28787,
+            28788,
+            28789,
+            28790
+          ],
+          "extranonces": [
+            75,
+            76,
+            77,
+            78,
+            86
+          ],
+          "lanes": [
+            25,
+            1,
+            19,
+            4,
+            10
+          ],
+          "b79": [
+            47,
+            10,
+            1,
+            46,
+            5
+          ],
+          "dt_seconds": [
+            499,
+            66,
+            2219,
+            290
+          ],
+          "pair_rates_mhs": [
+            0.34,
+            0.351,
+            0.349,
+            104.003
+          ],
+          "median_rate_mhs": 0.35,
+          "utc_start": "2009-12-05 21:27:41 UTC",
+          "utc_end": "2009-12-05 22:18:55 UTC"
+        },
+        {
+          "length": 5,
+          "heights": [
+            31522,
+            31523,
+            31524,
+            31525,
+            31526
+          ],
+          "extranonces": [
+            274,
+            275,
+            276,
+            277,
+            278
+          ],
+          "lanes": [
+            16,
+            20,
+            1,
+            13,
+            11
+          ],
+          "b79": [
+            11,
+            28,
+            3,
+            9,
+            13
+          ],
+          "dt_seconds": [
+            1577,
+            169,
+            534,
+            754
+          ],
+          "pair_rates_mhs": [
+            0.298,
+            0.303,
+            0.299,
+            0.3
+          ],
+          "median_rate_mhs": 0.299,
+          "utc_start": "2009-12-25 15:42:21 UTC",
+          "utc_end": "2009-12-25 16:32:55 UTC"
+        }
+      ],
+      "fast_post54k_species": {
+        "definition": "post-54,317 primary strict runs with median implied pair rate 10-30 MH/s",
+        "runs": 29,
+        "blocks": 94,
+        "height_min": 55724,
+        "height_max": 65160,
+        "utc_first": "2010-05-14 01:57:16 UTC",
+        "utc_last": "2010-07-09 22:41:07 UTC",
+        "median_rate_mhs": 17.514,
+        "b79_zero_pct": 4.255,
+        "b79_ge128_pct": 44.681,
+        "background_post54k_b79_zero_pct": 18.988,
+        "background_post54k_b79_ge128_pct": 4.648,
+        "runs_detail": [
+          {
+            "heights": [
+              57545,
+              57546,
+              57547,
+              57548,
+              57549
+            ],
+            "extranonces": [
+              53,
+              56,
+              58,
+              61,
+              62
+            ],
+            "b79": [
+              0,
+              3,
+              217,
+              235,
+              171
+            ],
+            "median_rate_mhs": 17.314
+          },
+          {
+            "heights": [
+              56167,
+              56168,
+              56169,
+              56170
+            ],
+            "extranonces": [
+              147,
+              148,
+              152,
+              153
+            ],
+            "b79": [
+              176,
+              204,
+              100,
+              206
+            ],
+            "median_rate_mhs": 15.379
+          },
+          {
+            "heights": [
+              56920,
+              56921,
+              56922,
+              56923
+            ],
+            "extranonces": [
+              5,
+              6,
+              13,
+              16
+            ],
+            "b79": [
+              254,
+              40,
+              255,
+              49
+            ],
+            "median_rate_mhs": 17.517
+          },
+          {
+            "heights": [
+              58371,
+              58372,
+              58373,
+              58374
+            ],
+            "extranonces": [
+              143,
+              144,
+              145,
+              146
+            ],
+            "b79": [
+              175,
+              183,
+              115,
+              57
+            ],
+            "median_rate_mhs": 18.115
+          },
+          {
+            "heights": [
+              60922,
+              60923,
+              60924,
+              60925
+            ],
+            "extranonces": [
+              8,
+              12,
+              13,
+              15
+            ],
+            "b79": [
+              248,
+              0,
+              103,
+              9
+            ],
+            "median_rate_mhs": 19.531
+          },
+          {
+            "heights": [
+              65157,
+              65158,
+              65159,
+              65160
+            ],
+            "extranonces": [
+              24,
+              28,
+              29,
+              31
+            ],
+            "b79": [
+              64,
+              23,
+              3,
+              81
+            ],
+            "median_rate_mhs": 10.531
+          },
+          {
+            "heights": [
+              55724,
+              55725,
+              55726
+            ],
+            "extranonces": [
+              8,
+              9,
+              16
+            ],
+            "b79": [
+              58,
+              0,
+              8
+            ],
+            "median_rate_mhs": 18.257
+          },
+          {
+            "heights": [
+              56125,
+              56126,
+              56127
+            ],
+            "extranonces": [
+              40,
+              41,
+              42
+            ],
+            "b79": [
+              102,
+              201,
+              66
+            ],
+            "median_rate_mhs": 15.615
+          },
+          {
+            "heights": [
+              57009,
+              57010,
+              57011
+            ],
+            "extranonces": [
+              225,
+              226,
+              227
+            ],
+            "b79": [
+              8,
+              223,
+              218
+            ],
+            "median_rate_mhs": 17.715
+          },
+          {
+            "heights": [
+              57098,
+              57099,
+              57100
+            ],
+            "extranonces": [
+              70,
+              72,
+              73
+            ],
+            "b79": [
+              148,
+              55,
+              239
+            ],
+            "median_rate_mhs": 16.546
+          },
+          {
+            "heights": [
+              57776,
+              57777,
+              57778
+            ],
+            "extranonces": [
+              35,
+              37,
+              44
+            ],
+            "b79": [
+              104,
+              35,
+              201
+            ],
+            "median_rate_mhs": 17.325
+          },
+          {
+            "heights": [
+              57781,
+              57782,
+              57783
+            ],
+            "extranonces": [
+              47,
+              49,
+              50
+            ],
+            "b79": [
+              182,
+              197,
+              191
+            ],
+            "median_rate_mhs": 17.514
+          },
+          {
+            "heights": [
+              58238,
+              58239,
+              58240
+            ],
+            "extranonces": [
+              118,
+              122,
+              124
+            ],
+            "b79": [
+              254,
+              229,
+              99
+            ],
+            "median_rate_mhs": 23.128
+          },
+          {
+            "heights": [
+              58721,
+              58722,
+              58723
+            ],
+            "extranonces": [
+              65,
+              69,
+              71
+            ],
+            "b79": [
+              139,
+              73,
+              76
+            ],
+            "median_rate_mhs": 17.939
+          },
+          {
+            "heights": [
+              59289,
+              59290,
+              59291
+            ],
+            "extranonces": [
+              63,
+              66,
+              68
+            ],
+            "b79": [
+              73,
+              10,
+              63
+            ],
+            "median_rate_mhs": 10.324
+          },
+          {
+            "heights": [
+              59778,
+              59779,
+              59780
+            ],
+            "extranonces": [
+              106,
+              110,
+              112
+            ],
+            "b79": [
+              223,
+              11,
+              148
+            ],
+            "median_rate_mhs": 22.148
+          },
+          {
+            "heights": [
+              60034,
+              60035,
+              60036
+            ],
+            "extranonces": [
+              147,
+              148,
+              150
+            ],
+            "b79": [
+              142,
+              97,
+              145
+            ],
+            "median_rate_mhs": 17.432
+          },
+          {
+            "heights": [
+              60288,
+              60289,
+              60290
+            ],
+            "extranonces": [
+              87,
+              88,
+              89
+            ],
+            "b79": [
+              33,
+              111,
+              69
+            ],
+            "median_rate_mhs": 17.011
+          },
+          {
+            "heights": [
+              60470,
+              60471,
+              60472
+            ],
+            "extranonces": [
+              24,
+              27,
+              28
+            ],
+            "b79": [
+              168,
+              45,
+              40
+            ],
+            "median_rate_mhs": 17.488
+          },
+          {
+            "heights": [
+              60936,
+              60937,
+              60938
+            ],
+            "extranonces": [
+              46,
+              52,
+              53
+            ],
+            "b79": [
+              175,
+              53,
+              29
+            ],
+            "median_rate_mhs": 18.415
+          },
+          {
+            "heights": [
+              61081,
+              61082,
+              61083
+            ],
+            "extranonces": [
+              34,
+              35,
+              36
+            ],
+            "b79": [
+              45,
+              114,
+              188
+            ],
+            "median_rate_mhs": 17.757
+          },
+          {
+            "heights": [
+              61110,
+              61111,
+              61112
+            ],
+            "extranonces": [
+              112,
+              116,
+              120
+            ],
+            "b79": [
+              8,
+              207,
+              131
+            ],
+            "median_rate_mhs": 24.102
+          },
+          {
+            "heights": [
+              61147,
+              61148,
+              61149
+            ],
+            "extranonces": [
+              222,
+              226,
+              228
+            ],
+            "b79": [
+              186,
+              0,
+              133
+            ],
+            "median_rate_mhs": 17.203
+          },
+          {
+            "heights": [
+              61335,
+              61336,
+              61337
+            ],
+            "extranonces": [
+              341,
+              342,
+              344
+            ],
+            "b79": [
+              149,
+              240,
+              173
+            ],
+            "median_rate_mhs": 17.431
+          },
+          {
+            "heights": [
+              61917,
+              61918,
+              61919
+            ],
+            "extranonces": [
+              193,
+              196,
+              198
+            ],
+            "b79": [
+              38,
+              223,
+              15
+            ],
+            "median_rate_mhs": 22.138
+          },
+          {
+            "heights": [
+              62039,
+              62040,
+              62041
+            ],
+            "extranonces": [
+              207,
+              217,
+              222
+            ],
+            "b79": [
+              95,
+              13,
+              206
+            ],
+            "median_rate_mhs": 20.773
+          },
+          {
+            "heights": [
+              62119,
+              62120,
+              62121
+            ],
+            "extranonces": [
+              91,
+              92,
+              93
+            ],
+            "b79": [
+              239,
+              118,
+              18
+            ],
+            "median_rate_mhs": 17.047
+          },
+          {
+            "heights": [
+              63394,
+              63395,
+              63396
+            ],
+            "extranonces": [
+              46,
+              47,
+              53
+            ],
+            "b79": [
+              201,
+              27,
+              47
+            ],
+            "median_rate_mhs": 16.466
+          },
+          {
+            "heights": [
+              63716,
+              63717,
+              63718
+            ],
+            "extranonces": [
+              148,
+              149,
+              152
+            ],
+            "b79": [
+              15,
+              181,
+              42
+            ],
+            "median_rate_mhs": 18.703
+          }
+        ]
+      }
+    },
+    "implied_hashrates_mhs": {
+      "formula": "((dExtraNonce - 1) * 2^32 + nonce_later) / dt / 1e6, matching src/pizza.py",
+      "patoshi_core_consecutive_pairs": {
+        "n_pairs": 22203,
+        "quantiles_mhs": [
+          0.001,
+          2.632,
+          7.272,
+          18.417,
+          40.031,
+          75.522,
+          232.736,
+          26291.559
+        ],
+        "median_mhs": 18.417
+      },
+      "nonpat_primary_streak_pairs_0_54316": {
+        "n_pairs": 945,
+        "quantiles_mhs": [
+          0.067,
+          0.295,
+          0.33,
+          0.819,
+          4.327,
+          10.821,
+          127.187,
+          557.081
+        ],
+        "median_mhs": 0.819
+      },
+      "nonpat_primary_streak_pairs_54317_70000": {
+        "n_pairs": 85,
+        "quantiles_mhs": [
+          0.173,
+          12.235,
+          16.596,
+          17.528,
+          18.746,
+          49.154,
+          885.282,
+          4297.479
+        ],
+        "median_mhs": 17.528
+      }
+    }
+  },
+  "out_of_sample_false_positive_54317_70000": {
+    "filter": {
+      "lanes": [
+        0,
+        2
+      ],
+      "extraNonce_ceiling": 6553,
+      "span_heights": 60,
+      "step_max": 1500,
+      "anchor_outer_fraction_frac": 0.2,
+      "timing_residual": "dt - 11.1*dExtraNonce in [300, 5100] seconds",
+      "path_minimum_anchors": 6
+    },
+    "patoshi_validation_50000_54316": {
+      "timed_300_5100_pool": 653,
+      "timed_300_5100_paths": 11,
+      "timed_300_5100_blocks": 363,
+      "timed_295_5105_paths": 11,
+      "timed_295_5105_blocks": 368
+    },
+    "out_of_sample_54317_70000": {
+      "total_blocks": 15684,
+      "lane02_all_blocks": 1196,
+      "lane02_e_le_6553_pool": 1179,
+      "pool_fraction_of_blocks": 0.075172,
+      "timed_300_5100_paths": 0,
+      "timed_300_5100_blocks": 0,
+      "timed_295_5105_paths": 0,
+      "timed_295_5105_blocks": 0,
+      "blind_paths": 0,
+      "blind_blocks": 0,
+      "path_sensitivity": {
+        "minimum_2_timed_False": {
+          "paths": 17,
+          "blocks": 50,
+          "lengths": [
+            6,
+            3,
+            3,
+            3,
+            3,
+            6,
+            4,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "minimum_2_timed_True": {
+          "paths": 1,
+          "blocks": 2,
+          "lengths": [
+            2
+          ]
+        },
+        "minimum_3_timed_False": {
+          "paths": 5,
+          "blocks": 18,
+          "lengths": [
+            6,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "minimum_3_timed_True": {
+          "paths": 0,
+          "blocks": 0,
+          "lengths": []
+        },
+        "minimum_4_timed_False": {
+          "paths": 1,
+          "blocks": 6,
+          "lengths": [
+            6
+          ]
+        },
+        "minimum_4_timed_True": {
+          "paths": 0,
+          "blocks": 0,
+          "lengths": []
+        },
+        "minimum_6_timed_False": {
+          "paths": 0,
+          "blocks": 0,
+          "lengths": []
+        },
+        "minimum_6_timed_True": {
+          "paths": 0,
+          "blocks": 0,
+          "lengths": []
+        }
+      },
+      "pairwise_background": {
+        "lo": 54317,
+        "hi": 70000,
+        "total_blocks": 15684,
+        "pool_lane02_e_le_6553": 1179,
+        "pool_fraction": 0.075172,
+        "lane02_all": 1196,
+        "potential_rising_pairs_span60_step1500": 1851,
+        "qualifying_pairs_timing_300_5100": 348,
+        "qualifying_fraction_of_rising_pairs": 0.188006,
+        "qualifying_pairs_per_pool_block": 0.295165,
+        "qualifying_pairs_per_total_block": 0.022188,
+        "blocks_involved_in_edges": 491,
+        "longest_edge_chain_length": 7,
+        "longest_edge_chain_heights": [
+          65819,
+          65829,
+          65856,
+          65907,
+          65959,
+          65975,
+          66033
+        ]
+      },
+      "pairwise_background_patoshi_era_50000_54316": {
+        "lo": 50000,
+        "hi": 54316,
+        "total_blocks": 4317,
+        "pool_lane02_e_le_6553": 653,
+        "pool_fraction": 0.151262,
+        "lane02_all": 653,
+        "potential_rising_pairs_span60_step1500": 3010,
+        "qualifying_pairs_timing_300_5100": 681,
+        "qualifying_fraction_of_rising_pairs": 0.226246,
+        "qualifying_pairs_per_pool_block": 1.042879,
+        "qualifying_pairs_per_total_block": 0.157748,
+        "blocks_involved_in_edges": 522,
+        "longest_edge_chain_length": 72,
+        "longest_edge_chain_heights": [
+          51479,
+          51484,
+          51492,
+          51522,
+          51527,
+          51544,
+          51558,
+          51563,
+          51576,
+          51583,
+          51610,
+          51626,
+          51639,
+          51650,
+          51664,
+          51673,
+          51691,
+          51700,
+          51710,
+          51715,
+          51720,
+          51728,
+          51730,
+          51737,
+          51746,
+          51753,
+          51757,
+          51763,
+          51770,
+          51783,
+          51793,
+          51795,
+          51801,
+          51809,
+          51817,
+          51820,
+          51830,
+          51837,
+          51845,
+          51858,
+          51873,
+          51893,
+          51900,
+          51911,
+          51927,
+          51938,
+          51944,
+          51964,
+          51977,
+          51989,
+          51997,
+          52002,
+          52013,
+          52028,
+          52038,
+          52044,
+          52048,
+          52055,
+          52063,
+          52075,
+          52082,
+          52096,
+          52107,
+          52110,
+          52117,
+          52126,
+          52140,
+          52148,
+          52150,
+          52161,
+          52171,
+          52185
+        ]
+      },
+      "null_permutation_shuffle_extranonce_in_pool": {
+        "observed_edges": 348,
+        "null_mean_edges": 345.99,
+        "null_sd_edges": 19.487,
+        "null_max_edges": 411,
+        "p_null_ge_observed": 0.465,
+        "draws": 200
+      },
+      "direct_extension_from_54316": [],
+      "longest_edge_chain_details": [
+        {
+          "height": 65819,
+          "utc": "2010-07-12 12:38:21 UTC",
+          "extranonce": 32,
+          "lane": 2,
+          "outer_fraction_u": 0.00339,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 65829,
+          "utc": "2010-07-12 12:55:21 UTC",
+          "extranonce": 43,
+          "lane": 2,
+          "outer_fraction_u": 0.00202,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 65856,
+          "utc": "2010-07-12 13:37:26 UTC",
+          "extranonce": 193,
+          "lane": 2,
+          "outer_fraction_u": 0.00469,
+          "b79": 1,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 65907,
+          "utc": "2010-07-12 15:20:38 UTC",
+          "extranonce": 306,
+          "lane": 2,
+          "outer_fraction_u": 0.00228,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 65959,
+          "utc": "2010-07-12 16:52:27 UTC",
+          "extranonce": 353,
+          "lane": 2,
+          "outer_fraction_u": 0.00273,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 65975,
+          "utc": "2010-07-12 17:14:52 UTC",
+          "extranonce": 354,
+          "lane": 2,
+          "outer_fraction_u": 0.00051,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        },
+        {
+          "height": 66033,
+          "utc": "2010-07-12 18:44:39 UTC",
+          "extranonce": 566,
+          "lane": 2,
+          "outer_fraction_u": 0.00126,
+          "b79": 0,
+          "anchor_u_ge_0.2": false
+        }
+      ],
+      "lane02_e_le_25_after_54316": 107
+    },
+    "conclusion": "No Patoshi-like continuation: 0 paths at minimum 6 anchors; 348 qualifying pairwise edges are indistinguishable from the shuffled-ExtraNonce null (p=0.465) and are 7.11x rarer per block than in 50,000..54,316; longest 7-block chain (6 edges) is in the post-65,500 low-b79 burst and has no anchor (u<0.005)."
+  },
+  "restart_and_gap_forensics": {
+    "definitions": {
+      "low_event": "Patoshi block with ExtraNonce <= 25",
+      "reset_transition": "Patoshi block with ExtraNonce <= 25 whose previous Patoshi block had ExtraNonce > 25",
+      "primary_patoshi_set": "Lopp \u222a late blind 371 \u222a late timed 368 (22,325 blocks)",
+      "release_dates_note": "v0.1 is the known initial release date; other dates are local ../btc/bitcoin git tag commit dates (v0.2.0 tag shares commit with v0.2rc2)."
+    },
+    "primary_lopp_late": {
+      "n_patoshi_blocks_1_54316": 22325,
+      "low_e_le_25_blocks": 333,
+      "reset_transitions_prev_e_gt25_to_le25": 99,
+      "reset_utc_hour_chi2_vs_uniform": 21.0,
+      "reset_utc_hour_p_vs_uniform": 0.5810875158581099,
+      "reset_dow_chi2_vs_uniform": 6.99,
+      "reset_dow_p_vs_uniform": 0.32178234614160295,
+      "reset_utc_hour_counts": [
+        5,
+        3,
+        8,
+        5,
+        4,
+        2,
+        2,
+        5,
+        4,
+        2,
+        2,
+        4,
+        3,
+        6,
+        5,
+        9,
+        4,
+        2,
+        3,
+        7,
+        3,
+        5,
+        4,
+        2
+      ],
+      "reset_dow_counts_mon0": [
+        10,
+        9,
+        19,
+        16,
+        16,
+        18,
+        11
+      ],
+      "low_utc_hour_chi2_vs_uniform": 68.802,
+      "low_utc_hour_p_vs_uniform": 1.8593759910645602e-06,
+      "low_dow_chi2_vs_uniform": 19.964,
+      "low_dow_p_vs_uniform": 0.0028105927106472084,
+      "reset_gap_since_prior_patoshi_seconds": {
+        "quantiles_0_10_25_50_75_90_99_100": [
+          270,
+          1766,
+          3494,
+          4995,
+          8967,
+          47596,
+          473966,
+          862029
+        ],
+        "mean": 29985.1,
+        "fraction_gt_1h": 0.7374,
+        "fraction_gt_6h": 0.1616,
+        "fraction_gt_24h": 0.0909,
+        "gap_categories": {
+          "le_1h": 26,
+          "1h_to_6h": 57,
+          "6h_to_24h": 7,
+          "gt_24h": 9
+        }
+      },
+      "nonlow_gap_since_prior_patoshi_seconds": {
+        "quantiles_0_10_25_50_75_90_99_100": [
+          22,
+          523,
+          779,
+          1204,
+          1904,
+          3569,
+          6941,
+          381172
+        ],
+        "mean": 1731.0,
+        "fraction_gt_1h": 0.0989,
+        "fraction_gt_6h": 0.0013
+      },
+      "reset_vs_nonlow_gap_mannwhitney_greater_p": 5.058014038946665e-41,
+      "reset_gap_since_prior_block_overall_seconds": {
+        "quantiles_0_10_25_50_75_90_99_100": [
+          25,
+          236,
+          632,
+          1490,
+          3049,
+          3839,
+          87221,
+          90390
+        ],
+        "median": 1490
+      },
+      "monthly_reset_counts": {
+        "2009-01": 17,
+        "2009-02": 6,
+        "2009-03": 6,
+        "2009-04": 6,
+        "2009-05": 6,
+        "2009-06": 10,
+        "2009-07": 5,
+        "2009-08": 5,
+        "2009-09": 7,
+        "2009-10": 6,
+        "2009-11": 6,
+        "2009-12": 5,
+        "2010-01": 4,
+        "2010-02": 1,
+        "2010-03": 3,
+        "2010-04": 6
+      },
+      "release_windows": [
+        {
+          "release": "v0.1",
+          "date_utc": "2009-01-09T00:00:00+00:00",
+          "source": "known initial release",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 6,
+            "7": 8,
+            "14": 11
+          }
+        },
+        {
+          "release": "v0.1.5",
+          "date_utc": "2009-09-16T13:26:04+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 1,
+            "7": 1,
+            "14": 4
+          }
+        },
+        {
+          "release": "v0.1.6test1",
+          "date_utc": "2009-11-08T04:24:52+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 1,
+            "7": 1,
+            "14": 3
+          }
+        },
+        {
+          "release": "v0.2.0",
+          "date_utc": "2009-12-14T02:12:01+00:00",
+          "source": "local git tag v0.2rc2/v0.2.0",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 1,
+            "3": 1,
+            "7": 2,
+            "14": 2
+          }
+        },
+        {
+          "release": "v0.2.2",
+          "date_utc": "2010-02-17T17:22:01+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 0,
+            "7": 0,
+            "14": 1
+          }
+        },
+        {
+          "release": "v0.2.4",
+          "date_utc": "2010-02-20T21:59:59+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 0,
+            "7": 1,
+            "14": 1
+          }
+        },
+        {
+          "release": "v0.2.5",
+          "date_utc": "2010-02-21T21:42:01+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 0,
+            "7": 1,
+            "14": 1
+          }
+        },
+        {
+          "release": "v0.2.6",
+          "date_utc": "2010-02-23T22:01:39+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 1,
+            "7": 1,
+            "14": 1
+          }
+        },
+        {
+          "release": "v0.2.7",
+          "date_utc": "2010-02-25T21:55:27+00:00",
+          "source": "local git tag",
+          "reset_transitions_after_1_3_7_14_days": {
+            "1": 0,
+            "3": 0,
+            "7": 0,
+            "14": 1
+          }
+        }
+      ],
+      "release_window_aggregate_excluding_v0.1": {
+        "1": {
+          "observed": 1,
+          "expected_uniform_rate": 1.652,
+          "poisson_p_ge_observed": 0.8083287451919483
+        },
+        "3": {
+          "observed": 4,
+          "expected_uniform_rate": 4.956,
+          "poisson_p_ge_observed": 0.7287318850533719
+        },
+        "7": {
+          "observed": 7,
+          "expected_uniform_rate": 11.564,
+          "poisson_p_ge_observed": 0.9417756281527725
+        },
+        "14": {
+          "observed": 14,
+          "expected_uniform_rate": 23.128,
+          "poisson_p_ge_observed": 0.9836029812057884
+        }
+      }
+    },
+    "sensitivity": {
+      "grogan_main": {
+        "n_patoshi_blocks_1_54316": 22368,
+        "low_e_le_25_blocks": 362,
+        "reset_transitions_prev_e_gt25_to_le25": 102,
+        "reset_utc_hour_chi2_vs_uniform": 25.059,
+        "reset_utc_hour_p_vs_uniform": 0.34725951420379,
+        "reset_dow_chi2_vs_uniform": 7.392,
+        "reset_dow_p_vs_uniform": 0.2860973681140184,
+        "reset_utc_hour_counts": [
+          6,
+          4,
+          8,
+          6,
+          5,
+          1,
+          2,
+          6,
+          5,
+          1,
+          1,
+          5,
+          4,
+          5,
+          6,
+          9,
+          3,
+          3,
+          4,
+          6,
+          3,
+          5,
+          2,
+          2
+        ],
+        "reset_dow_counts_mon0": [
+          9,
+          9,
+          18,
+          19,
+          17,
+          17,
+          13
+        ],
+        "low_utc_hour_chi2_vs_uniform": 51.569,
+        "low_utc_hour_p_vs_uniform": 0.0005710788124081434,
+        "low_dow_chi2_vs_uniform": 22.884,
+        "low_dow_p_vs_uniform": 0.0008362832632375916,
+        "reset_gap_since_prior_patoshi_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            270,
+            1552,
+            3463,
+            5070,
+            8645,
+            44607,
+            463828,
+            862029
+          ],
+          "mean": 30719.8,
+          "fraction_gt_1h": 0.7353,
+          "fraction_gt_6h": 0.1667,
+          "fraction_gt_24h": 0.0882,
+          "gap_categories": {
+            "le_1h": 27,
+            "1h_to_6h": 58,
+            "6h_to_24h": 8,
+            "gt_24h": 9
+          }
+        },
+        "nonlow_gap_since_prior_patoshi_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            22,
+            527,
+            783,
+            1209,
+            1917,
+            3600,
+            6900,
+            564021
+          ],
+          "mean": 1721.0,
+          "fraction_gt_1h": 0.1,
+          "fraction_gt_6h": 0.0008
+        },
+        "reset_vs_nonlow_gap_mannwhitney_greater_p": 1.8331989842889567e-41,
+        "reset_gap_since_prior_block_overall_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            25,
+            282,
+            638,
+            1290,
+            2663,
+            3596,
+            86440,
+            90390
+          ],
+          "median": 1290
+        },
+        "monthly_reset_counts": {
+          "2009-01": 18,
+          "2009-02": 6,
+          "2009-03": 6,
+          "2009-04": 6,
+          "2009-05": 6,
+          "2009-06": 10,
+          "2009-07": 5,
+          "2009-08": 5,
+          "2009-09": 7,
+          "2009-10": 9,
+          "2009-11": 8,
+          "2009-12": 4,
+          "2010-01": 4,
+          "2010-02": 2,
+          "2010-03": 2,
+          "2010-04": 4
+        },
+        "release_windows": [
+          {
+            "release": "v0.1",
+            "date_utc": "2009-01-09T00:00:00+00:00",
+            "source": "known initial release",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 6,
+              "7": 9,
+              "14": 12
+            }
+          },
+          {
+            "release": "v0.1.5",
+            "date_utc": "2009-09-16T13:26:04+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 0,
+              "14": 3
+            }
+          },
+          {
+            "release": "v0.1.6test1",
+            "date_utc": "2009-11-08T04:24:52+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 2,
+              "7": 3,
+              "14": 5
+            }
+          },
+          {
+            "release": "v0.2.0",
+            "date_utc": "2009-12-14T02:12:01+00:00",
+            "source": "local git tag v0.2rc2/v0.2.0",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.2",
+            "date_utc": "2010-02-17T17:22:01+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 0,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.4",
+            "date_utc": "2010-02-20T21:59:59+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.5",
+            "date_utc": "2010-02-21T21:42:01+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.6",
+            "date_utc": "2010-02-23T22:01:39+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 1,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.7",
+            "date_utc": "2010-02-25T21:55:27+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 0,
+              "14": 1
+            }
+          }
+        ],
+        "release_window_aggregate_excluding_v0.1": {
+          "1": {
+            "observed": 0,
+            "expected_uniform_rate": 1.702,
+            "poisson_p_ge_observed": 1.0
+          },
+          "3": {
+            "observed": 3,
+            "expected_uniform_rate": 5.106,
+            "poisson_p_ge_observed": 0.883999486860377
+          },
+          "7": {
+            "observed": 7,
+            "expected_uniform_rate": 11.914,
+            "poisson_p_ge_observed": 0.9519409535506597
+          },
+          "14": {
+            "observed": 14,
+            "expected_uniform_rate": 23.828,
+            "poisson_p_ge_observed": 0.9883340589460334
+          }
+        }
+      },
+      "pat_union_with_grogan_ledger": {
+        "n_patoshi_blocks_1_54316": 22554,
+        "low_e_le_25_blocks": 400,
+        "reset_transitions_prev_e_gt25_to_le25": 115,
+        "reset_utc_hour_chi2_vs_uniform": 19.609,
+        "reset_utc_hour_p_vs_uniform": 0.665386402871248,
+        "reset_dow_chi2_vs_uniform": 7.896,
+        "reset_dow_p_vs_uniform": 0.2458482363585922,
+        "reset_utc_hour_counts": [
+          6,
+          4,
+          9,
+          6,
+          5,
+          3,
+          2,
+          7,
+          5,
+          3,
+          2,
+          5,
+          5,
+          5,
+          5,
+          9,
+          5,
+          3,
+          5,
+          8,
+          3,
+          5,
+          3,
+          2
+        ],
+        "reset_dow_counts_mon0": [
+          12,
+          10,
+          21,
+          20,
+          21,
+          18,
+          13
+        ],
+        "low_utc_hour_chi2_vs_uniform": 65.36,
+        "low_utc_hour_p_vs_uniform": 6.191948728639929e-06,
+        "low_dow_chi2_vs_uniform": 20.28,
+        "low_dow_p_vs_uniform": 0.002468765722977162,
+        "reset_gap_since_prior_patoshi_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            270,
+            1495,
+            2883,
+            4746,
+            8156,
+            35861,
+            429159,
+            862029
+          ],
+          "mean": 25714.6,
+          "fraction_gt_1h": 0.713,
+          "fraction_gt_6h": 0.1391,
+          "fraction_gt_24h": 0.0783,
+          "gap_categories": {
+            "le_1h": 33,
+            "1h_to_6h": 66,
+            "6h_to_24h": 7,
+            "gt_24h": 9
+          }
+        },
+        "nonlow_gap_since_prior_patoshi_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            -97,
+            523,
+            779,
+            1207,
+            1918,
+            3583,
+            6821,
+            381172
+          ],
+          "mean": 1715.3,
+          "fraction_gt_1h": 0.0994,
+          "fraction_gt_6h": 0.0009
+        },
+        "reset_vs_nonlow_gap_mannwhitney_greater_p": 6.311468471838487e-43,
+        "reset_gap_since_prior_block_overall_seconds": {
+          "quantiles_0_10_25_50_75_90_99_100": [
+            25,
+            272,
+            623,
+            1490,
+            2796,
+            3835,
+            77132,
+            90390
+          ],
+          "median": 1490
+        },
+        "monthly_reset_counts": {
+          "2009-01": 20,
+          "2009-02": 6,
+          "2009-03": 6,
+          "2009-04": 6,
+          "2009-05": 6,
+          "2009-06": 10,
+          "2009-07": 5,
+          "2009-08": 5,
+          "2009-09": 8,
+          "2009-10": 13,
+          "2009-11": 8,
+          "2009-12": 5,
+          "2010-01": 4,
+          "2010-02": 2,
+          "2010-03": 4,
+          "2010-04": 7
+        },
+        "release_windows": [
+          {
+            "release": "v0.1",
+            "date_utc": "2009-01-09T00:00:00+00:00",
+            "source": "known initial release",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 6,
+              "7": 10,
+              "14": 13
+            }
+          },
+          {
+            "release": "v0.1.5",
+            "date_utc": "2009-09-16T13:26:04+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 1,
+              "7": 1,
+              "14": 4
+            }
+          },
+          {
+            "release": "v0.1.6test1",
+            "date_utc": "2009-11-08T04:24:52+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 2,
+              "7": 3,
+              "14": 5
+            }
+          },
+          {
+            "release": "v0.2.0",
+            "date_utc": "2009-12-14T02:12:01+00:00",
+            "source": "local git tag v0.2rc2/v0.2.0",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 1,
+              "3": 1,
+              "7": 2,
+              "14": 2
+            }
+          },
+          {
+            "release": "v0.2.2",
+            "date_utc": "2010-02-17T17:22:01+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 0,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.4",
+            "date_utc": "2010-02-20T21:59:59+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.5",
+            "date_utc": "2010-02-21T21:42:01+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.6",
+            "date_utc": "2010-02-23T22:01:39+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 1,
+              "7": 1,
+              "14": 1
+            }
+          },
+          {
+            "release": "v0.2.7",
+            "date_utc": "2010-02-25T21:55:27+00:00",
+            "source": "local git tag",
+            "reset_transitions_after_1_3_7_14_days": {
+              "1": 0,
+              "3": 0,
+              "7": 0,
+              "14": 1
+            }
+          }
+        ],
+        "release_window_aggregate_excluding_v0.1": {
+          "1": {
+            "observed": 1,
+            "expected_uniform_rate": 1.919,
+            "poisson_p_ge_observed": 0.8532369189565783
+          },
+          "3": {
+            "observed": 5,
+            "expected_uniform_rate": 5.757,
+            "poisson_p_ge_observed": 0.6810743406377233
+          },
+          "7": {
+            "observed": 9,
+            "expected_uniform_rate": 13.433,
+            "poisson_p_ge_observed": 0.9184392964346803
+          },
+          "14": {
+            "observed": 16,
+            "expected_uniform_rate": 26.865,
+            "poisson_p_ge_observed": 0.9905660218961597
+          }
+        }
+      }
+    },
+    "interpretation": "Reset transitions are independent of UTC hour/day-of-week and show no spike after client release dates; they occur after much longer gaps than non-reset blocks (median 4,995s vs 1,204s, Mann-Whitney p=5.1e-41), consistent with restarts after downtime rather than a fixed human schedule; short-gap resets remain possible automated/watchdog restarts."
+  },
+  "follow_up_experiments": {
+    "timer_robustness": [
+      "Pre-register a full specification curve: all 36+ path settings x timing windows [300,5100]/[295,5105] x four Patoshi label sets, reported without selection, with run-level block bootstrap rather than block-level p-values.",
+      "Run matched-null calibration in every era: shuffle ExtraNonce within 2016-height bins and preserve nonce lanes/timestamps; report observed vs null path and pairwise-edge counts for 2009, 50k..54,316 and 54,317..70,000.",
+      "Cross-validate the 11.1s slope across retarget epochs and difficulty regimes; test for slope drift, clock skew, negative inter-block times, and timestamp withholding by comparing header time vs mediantime and using alternate timestamp estimators.",
+      "Replay raw headers from data/headers.bin/long.bin and verify all candidate links against reconstructed coinbases/Merkle roots; test sensitivity to endpoint choice (start/end anchors) and to replacing Lopp with GPoet high/medium or Grogan main.",
+      "Power analysis for reawakening: simulate Patoshi-like 2-lane ramps with realistic nonce/ExtraNonce distributions at 54,317..70,000 and quantify minimum detectable chain length/edge rate; publish the exact false-positive background table.",
+      "Test competing physical models (independent geometric discovery, multi-lane parallel scanning, timestamp jitter, withholding) via likelihood/ABC using residual distribution and outside-lane peer blocks as controls."
+    ],
+    "broader_blockchain_patterns": [
+      "Fit mixture/changepoint models to b79 and nonce-lane distributions across 0..70,000 to identify miner-software regimes; validate the ~65,500 low-b79 burst and the ~15-18 MH/s high-b79 run species against independent block/transaction data.",
+      "Search 55,001..70,000 for coherent non-Patoshi streaks using multi-feature matching (ExtraNonce step, b79 regime, nonce mod 4/8/16, coinbase script/address) and test whether any candidate links to the 54,316 endpoint or to known May 2010 spend-linked rewards.",
+      "Use coinbase scriptSig/address reuse and fee-paying blocks to cluster non-Patoshi blocks into wallet/software families; compare with public miner lists and Grogan external clusters without using spend status as a classifier.",
+      "Test whether early SSE2/4-way/GPU software signatures appear as nonce mod-4/8/16 structure or nonce-range truncation in 50,000..70,000; compare with Bitcoin v0.3.10 (4-way SSE2, 2010-08-15) after height 70,000 as a positive control if headers are available.",
+      "Analyze Patoshi reset/gap events with a formal survival/competing-risks model (human restart vs crash/watchdog vs counter wrap), using block-time gaps, UTC hour, day-of-week, client releases and lane activity as covariates.",
+      "Scan unexplored 55,001..70,000 for other behavioral fingerprints: block size/ntx/fee regimes, mediantime/header-time residuals, difficulty-retarget boundary effects, and diurnal patterns after controlling for date and hash-rate growth."
+    ]
+  }
+}

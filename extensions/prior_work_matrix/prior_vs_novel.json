@@ -1,0 +1,129 @@
+{
+  "updated": "2026-12-30",
+  "scope": "Public claims only. \"Not found\" is not a priority claim: search was limited to the listed pages, without forums, comments or social media.",
+  "prior": [
+    {
+      "who": "Sergio Demian Lerner",
+      "sources": [
+        "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/",
+        "https://bitslog.com/2019/04/16/the-return-of-the-deniers-and-the-revenge-of-patoshi/",
+        "https://bitslog.com/2020/06/22/a-new-mystery-in-patoshi-timestamps/",
+        "https://bitslog.com/2020/08/22/the-patoshi-mining-machine/"
+      ],
+      "verification": "pages fetched 2026-12-30; keyword-filtered passages read, not every line or figure",
+      "prior_claims": [
+        "ExtraNonce is a \"slow realtime clock\" until restart (2013).",
+        "Stock miners increment ExtraNonce on external blocks; Patoshi \"doesn't seem to follow this rule\" (2019).",
+        "Patoshi timestamp gaps mostly start near 312 s and thin after about 1500 s; hypotheses include a ~5 min shut-off or an artificial >=300 s timestamp increment; ExtraNonce deltas look exponential (2020-06).",
+        "Restricted nonce ranges and re-mining of winning templates (2020-08)."
+      ]
+    },
+    {
+      "who": "Kim Nilsson",
+      "sources": [
+        "https://bitslog.com/2020/08/22/the-patoshi-mining-machine/"
+      ],
+      "verification": "second-hand: Lerner's acknowledgement",
+      "prior_claims": [
+        "Found the big-endian 163,840,000-wide nonce partition before Lerner."
+      ]
+    },
+    {
+      "who": "Jameson Lopp / BenSig",
+      "sources": [
+        "https://blog.lopp.net/was-satoshi-a-greedy-miner/",
+        "https://github.com/bensig/patoshi-addresses",
+        "https://github.com/jlopp/bitcoin-utils/blob/master/findPatoshiMiningStreaks.php"
+      ],
+      "verification": "pages fetched 2026-12-30",
+      "prior_claims": [
+        "Patoshi slept about 5 minutes after mining a block; subtracting 300 s makes gaps fit an exponential better.",
+        "No comparable pause after blocks mined by others; misattribution \"well under 1%\".",
+        "Hashrate about 4.35 MH/s from block frequency, stepping then declining.",
+        "BenSig republishes Lopp's 21,953-block list."
+      ]
+    },
+    {
+      "who": "Whale Alert",
+      "sources": [
+        "https://whale-alert.medium.com/the-satoshi-fortune-e49cf73f9a9b"
+      ],
+      "verification": "page fetched 2026-12-30",
+      "prior_claims": [
+        "22,503 Patoshi blocks (1,125,150 BTC mined) to height 54,316.",
+        "Nonce-ending ranges reflect work split across machines or cores; blocks per unit time held very steady over long periods."
+      ]
+    },
+    {
+      "who": "Zakk Easterbrook",
+      "sources": [
+        "https://github.com/zakkeasterbrook/-patoshi-timing-audit"
+      ],
+      "verification": "README fetched 2026-12-30; code not rerun",
+      "prior_claims": [
+        "The script behind Lopp's post-Patoshi child timing subtracted the wrong header; corrected, 36% of the published cases are under 5 min.",
+        "The pause hypothesis predates Lopp's test."
+      ]
+    },
+    {
+      "who": "Conor Grogan",
+      "sources": [
+        "extensions/satoshi-bitcoin-ledger/README.md",
+        "extensions/satoshi-bitcoin-ledger/docs/METHODOLOGY.md"
+      ],
+      "verification": "local copy read",
+      "prior_claims": [
+        "Reproducible spend-blind classifier: 22,368 HIGH+MED blocks to 54,316; 1,116,702.49 BTC unspent.",
+        "Timing residuals are used only to down-weight some candidates."
+      ]
+    }
+  ],
+  "tests_here": [
+    {
+      "id": "repo-clock",
+      "test": "gap - 11.1*dExtraNonce is close to Uniform[300,U] in four eras",
+      "builds_on": [
+        "Lerner 2013 (counter as clock)",
+        "Lerner 2020 (floor and 1500 s ceiling)",
+        "Lopp 2022 (5 min sleep)"
+      ],
+      "novelty": "extension: floor, early ceiling and counter-as-clock are prior; the joint 11.1 s coefficient and uniform residual are not found in the sources reviewed",
+      "result": "Repository README Finding 1.",
+      "caveat": "Coefficient and era boundaries were discovered in-sample."
+    },
+    {
+      "id": "poisson-split",
+      "test": "Poisson peer arrivals over R+11.1*dE explain the 0-peer vs >=1-peer split",
+      "builds_on": [
+        "repo-clock"
+      ],
+      "novelty": "not found in the sources reviewed",
+      "result": "Era 1 chi2 p=0.93; class KS p 0.46-0.80. All four eras pass with a 500-block local rate (p 0.08-0.93).",
+      "caveat": "Needs a local peer rate: era-constant rate fails in eras 2 and 4."
+    },
+    {
+      "id": "counter-dip",
+      "test": "Cause of equivalent lanes ~1.8 (not 2) after 26,919",
+      "builds_on": [
+        "Lerner 2019 (no increment on external blocks)"
+      ],
+      "novelty": "not found in the sources reviewed",
+      "result": "Persists under Lopp and Grogan labels. Peer interrupts explain at most ~22% pooled; interrupts plus missed labels ~55%.",
+      "caveat": "Residual unexplained. Lane count assumes non-miners hit nonce lanes uniformly."
+    },
+    {
+      "id": "alternatives",
+      "test": "Simulated non-timer explanations against KS and peer-nonce r",
+      "builds_on": [
+        "Lerner 2020 (artificial timestamp hypothesis)",
+        "Lopp 2022 (sleep vs timestamp argument)"
+      ],
+      "novelty": "extension: sleep-vs-timestamp question is prior; these simulations are not found in the sources reviewed",
+      "result": "Only the uniform pause matches KS among the models tried. No Patoshi header sits at MTP+1.",
+      "caveat": "Finite model set; says nothing about how a uniform delay was implemented."
+    }
+  ],
+  "tensions": [
+    "If the miner idled 5-25 min per block, hashrate inferred from block frequency (Lopp 4.35 MH/s) measures output, not hashing speed while active. This is an implication of the model, not a separate test."
+  ]
+}

@@ -1,0 +1,9 @@
+## Elapsed-time check · December 15
+
+Exploratory motivation. For a pair of consecutive Lopp labels, 11.1 s times their ExtraNonce difference removed most of the upper-edge scatter. Inspected gaps conditional on count of intervening blocks, and found later residuals for more intervening blocks. The following test quantifies that association. The nonce-based second endpoint has not yet been computed. The broad residual regimes have been seen in full. This is internal model checking, not external preregistration.
+
+Take neighboring Lopp entries with end height 2,000–16,563 or 16,566–24,228, rising counter by 1–40. Drop gaps outside 299–1,501 and 299–2,701 s respectively after correction. Preserve groups of 500 heights within period and counter step bins 1 / 2 / 3 / 4 / 5 / 6–8 / 9–12 / 13–20 / 21–40. Use a fixed seed and conditional randomization for within-stratum slopes.
+
+1. Does a larger residual predict the number of intervening blocks, using no outside timestamps? Estimate the ratio of the within-stratum slope to the average intervening blocks per second. Pure independent jitter predicts 0. A real elapsed interval with a stable outside Poisson process predicts about 1, subject to selection, clock noise and hash rate drift.
+2. Among intervals containing exactly one unlabelled block, is its ordinary header nonce larger when the residual is longer, even comparing within the same groups? This uses neither the outsider's timestamp nor the count as a varying response. A sequential scan starts near zero in public v0.1.5. Treat this as a noisy proxy. Also measure the three equal residual bands and the exact-step sensitivity. Controls include next-gap residual in place of current, and exclusion of all in-band outsiders.
+3. These tests do not distinguish a delay before mining from holding a solution before release or withholding work. They address the narrow claim of independent timestamp jitter with unchanged real timing.

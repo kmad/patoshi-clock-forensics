@@ -1,0 +1,2 @@
+Checked 478,559 linked PoW headers, 237 retargets, 50,000 duplicate headers, 70,001 rows and 63,884 single-transaction blocks.
+Last hash 0000000000000000011865af4122fe3b144e2cbeea86142e8ff2fb4107352d43

@@ -1,0 +1,341 @@
+{
+  "boundaries": {
+    "800": {
+      "timestamp": 1232194705,
+      "utc": "2009-01-17 12:18:25",
+      "counter": 387,
+      "labelled": true,
+      "hash": "00000000def8545899ea7274e5c59bda5982f8f960052774df45b7d5c64f9c5d"
+    },
+    "1300": {
+      "timestamp": 1232594123,
+      "utc": "2009-01-22 03:15:23",
+      "counter": 16,
+      "labelled": true,
+      "hash": "0000000047a712b762d9c91aa1cc2e33fb48ea64276a7086c3c10aa252a934ab"
+    },
+    "1386": {
+      "timestamp": 1232668740,
+      "utc": "2009-01-22 23:59:00",
+      "counter": 478,
+      "labelled": true,
+      "hash": "00000000ad99090dce514a009fb4fe0dedb178027e7dc15eadf765d8f69dbe75"
+    },
+    "1399": {
+      "timestamp": 1232723624,
+      "utc": "2009-01-23 15:13:44",
+      "counter": 223,
+      "labelled": false,
+      "hash": "0000000014ae456c104853e17deaed2a61eede544edd048e557eda88c20b88f5"
+    },
+    "1400": {
+      "timestamp": 1232726353,
+      "utc": "2009-01-23 15:59:13",
+      "counter": 7,
+      "labelled": true,
+      "hash": "00000000c9c28d2bb760225beaddbc212a01720869b624f088e9311df5b5d8f2"
+    },
+    "1401": {
+      "timestamp": 1232726498,
+      "utc": "2009-01-23 16:01:38",
+      "counter": 20,
+      "labelled": true,
+      "hash": "00000000c7a7852c997de77ca70c5788d2e49417142398b245c5d257a2d96075"
+    },
+    "1402": {
+      "timestamp": 1232726853,
+      "utc": "2009-01-23 16:07:33",
+      "counter": 21,
+      "labelled": true,
+      "hash": "0000000055e06ca8b6fcdb26b4541cbd9b495d7dfbc5a4a0d24ba15254f0f45f"
+    },
+    "1403": {
+      "timestamp": 1232727181,
+      "utc": "2009-01-23 16:13:01",
+      "counter": 15,
+      "labelled": true,
+      "hash": "000000005e2b0076ca0f6454bcd3f2444712c66865cf7d8ec7cb3a87e2e48471"
+    },
+    "1910": {
+      "timestamp": 1232949913,
+      "utc": "2009-01-26 06:05:13",
+      "counter": 1403,
+      "labelled": true,
+      "hash": "0000000000d4325fa7c9e97ac69cdf22a6803e925c5297d925fab14fd53e86a6"
+    },
+    "1911": {
+      "timestamp": 1232950013,
+      "utc": "2009-01-26 06:06:53",
+      "counter": 1386,
+      "labelled": true,
+      "hash": "0000000015099d9ce70a3da3ab91a7c2ebeba085c0513acee6618351414f4b6a"
+    },
+    "1913": {
+      "timestamp": 1232950298,
+      "utc": "2009-01-26 06:11:38",
+      "counter": 1408,
+      "labelled": true,
+      "hash": "000000006ddf1cbfb47499088b01454401df2dfe50e759a0ea30b5cbbc99acdb"
+    },
+    "1914": {
+      "timestamp": 1232950822,
+      "utc": "2009-01-26 06:20:22",
+      "counter": 1410,
+      "labelled": true,
+      "hash": "00000000a5dc6a24f52c2f0cde936fa10efe1b31240a04704ca2fbc7dfbf21ee"
+    },
+    "1915": {
+      "timestamp": 1232951326,
+      "utc": "2009-01-26 06:28:46",
+      "counter": 1418,
+      "labelled": true,
+      "hash": "00000000739c5e05d27949d20a623f246760e1006c9e6f29ca39c3ceba5a416f"
+    },
+    "1916": {
+      "timestamp": 1232960632,
+      "utc": "2009-01-26 09:03:52",
+      "counter": 332,
+      "labelled": false,
+      "hash": "00000000800cca5d11742408e3965a84424269df7cecca5896649b1521d22297"
+    },
+    "1921": {
+      "timestamp": 1232982699,
+      "utc": "2009-01-26 15:11:39",
+      "counter": 5,
+      "labelled": true,
+      "hash": "00000000e99dc5bc27514e37daf534abcd3ce26fd1e32e2c45e834c214f4c7ae"
+    },
+    "2126": {
+      "timestamp": 1233155676,
+      "utc": "2009-01-28 15:14:36",
+      "counter": 1036,
+      "labelled": true,
+      "hash": "000000002c45f5e772f779b811336f05ec6ff8644cfe8df6c405a67e176e271d"
+    },
+    "2532": {
+      "timestamp": 1233438589,
+      "utc": "2009-01-31 21:49:49",
+      "counter": 393,
+      "labelled": true,
+      "hash": "00000000c3323972d09a12c61078412126e11cc28a73fa6f3e9d3aa63234c4c4"
+    }
+  },
+  "windows": {
+    "before": {
+      "start": 800,
+      "end": 1386,
+      "seconds": 474035,
+      "count": 457,
+      "effective_mhs": 4.140685824213417
+    },
+    "between_labels": {
+      "start": 1400,
+      "end": 1915,
+      "seconds": 224973,
+      "count": 457,
+      "effective_mhs": 8.724735877998725
+    },
+    "after": {
+      "start": 1921,
+      "end": 2532,
+      "seconds": 455890,
+      "count": 457,
+      "effective_mhs": 4.305490369784393
+    },
+    "bracketed": {
+      "start": 1399,
+      "end": 1916,
+      "seconds": 237008,
+      "count": 458,
+      "effective_mhs": 8.299825480633595
+    },
+    "named_headers": {
+      "start": 1400,
+      "end": 1916,
+      "seconds": 234279,
+      "count": 457,
+      "effective_mhs": 8.378173052988135
+    },
+    "inclusive_numerator": {
+      "start": 1400,
+      "end": 1916,
+      "seconds": 234279,
+      "count": 458,
+      "effective_mhs": 8.39650603559861
+    },
+    "including_two_lulls": {
+      "start": 1386,
+      "end": 1921,
+      "seconds": 313959,
+      "count": 458,
+      "effective_mhs": 6.2655475317286875
+    },
+    "published_hours": 99,
+    "implied_by_published": 5.519430520521905
+  },
+  "slope_bounds": {
+    "before": {
+      "start": 1300,
+      "end": 1386,
+      "delta": 462,
+      "seconds": 74617,
+      "per_hour": 22.289826715091735,
+      "per_height": 5.372093023255814
+    },
+    "after": {
+      "start": 1921,
+      "end": 2126,
+      "delta": 1031,
+      "seconds": 172977,
+      "per_hour": 21.457187949843043,
+      "per_height": 5.029268292682927
+    },
+    "start_options": [
+      1400,
+      1401,
+      1402,
+      1403
+    ],
+    "end_options": [
+      1910,
+      1911,
+      1913,
+      1914,
+      1915
+    ],
+    "increments": [
+      1365,
+      1411
+    ],
+    "per_height": [
+      2.650485436893204,
+      2.7830374753451674
+    ],
+    "per_hour": [
+      21.842621114533745,
+      22.80588330370131
+    ]
+  },
+  "time_blind": {
+    "components": 69,
+    "assignments": 295147905179352825856,
+    "incompatible": 848,
+    "forced": 349,
+    "raw_in_window": 327,
+    "corrected_in_window": 348,
+    "eligible_replay": 267
+  },
+  "other_clock": {
+    "n": 60,
+    "pairwise_slopes": 1763,
+    "median_seconds": 494.70601851851853,
+    "effective_mhs": 8.68199025728901
+  },
+  "sensitivity": [
+    {
+      "group": "Lopp",
+      "start": 800,
+      "end": 1386,
+      "n": 457,
+      "per_day": 83.29511533958463
+    },
+    {
+      "group": "GPoet",
+      "start": 800,
+      "end": 1386,
+      "n": 455,
+      "per_day": 82.9305852943348
+    },
+    {
+      "group": "five_ranges",
+      "start": 800,
+      "end": 1386,
+      "n": 483,
+      "per_day": 88.03400592783234
+    },
+    {
+      "group": "other_ranges",
+      "start": 800,
+      "end": 1386,
+      "n": 103,
+      "per_day": 18.773297330365903
+    },
+    {
+      "group": "upper_half_outer_nonce",
+      "start": 800,
+      "end": 1386,
+      "n": 249,
+      "per_day": 45.383990633603005
+    },
+    {
+      "group": "Lopp",
+      "start": 1399,
+      "end": 1916,
+      "n": 458,
+      "per_day": 166.9614527779653
+    },
+    {
+      "group": "GPoet",
+      "start": 1399,
+      "end": 1916,
+      "n": 412,
+      "per_day": 150.19239856882467
+    },
+    {
+      "group": "five_ranges",
+      "start": 1399,
+      "end": 1916,
+      "n": 468,
+      "per_day": 170.60689934516978
+    },
+    {
+      "group": "other_ranges",
+      "start": 1399,
+      "end": 1916,
+      "n": 49,
+      "per_day": 17.862688179301966
+    },
+    {
+      "group": "upper_half_outer_nonce",
+      "start": 1399,
+      "end": 1916,
+      "n": 242,
+      "per_day": 88.21980692634848
+    },
+    {
+      "group": "Lopp",
+      "start": 1921,
+      "end": 2532,
+      "n": 457,
+      "per_day": 86.61036653578714
+    },
+    {
+      "group": "GPoet",
+      "start": 1921,
+      "end": 2532,
+      "n": 441,
+      "per_day": 83.57805611002654
+    },
+    {
+      "group": "five_ranges",
+      "start": 1921,
+      "end": 2532,
+      "n": 489,
+      "per_day": 92.67498738730835
+    },
+    {
+      "group": "other_ranges",
+      "start": 1921,
+      "end": 2532,
+      "n": 122,
+      "per_day": 23.121366996424577
+    },
+    {
+      "group": "upper_half_outer_nonce",
+      "start": 1921,
+      "end": 2532,
+      "n": 234,
+      "per_day": 44.34753997674878
+    }
+  ]
+}

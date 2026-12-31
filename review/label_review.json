@@ -1,0 +1,138 @@
+{
+  "1000": {
+    "Lopp": {
+      "n": 1331,
+      "out_of_range": 5,
+      "no_prior": 18,
+      "no_later": 24,
+      "lacking_either_in_range": 40,
+      "flagged": 45
+    },
+    "high": {
+      "n": 836,
+      "out_of_range": 0,
+      "no_prior": 8,
+      "no_later": 9,
+      "lacking_either_in_range": 17,
+      "flagged": 17
+    },
+    "others": {
+      "n": 3925,
+      "out_of_range": 3624,
+      "no_prior": 216,
+      "no_later": 152,
+      "lacking_either_in_range": 248,
+      "flagged": 3872
+    }
+  },
+  "cases": [
+    {
+      "height": 30150,
+      "lane": 3,
+      "counter": 93,
+      "in_range": false,
+      "incoming": 0,
+      "outgoing": 0,
+      "linked": false,
+      "Lopp": true,
+      "other_high": false
+    },
+    {
+      "height": 30169,
+      "lane": 2,
+      "counter": 113,
+      "in_range": true,
+      "incoming": 2,
+      "outgoing": 0,
+      "linked": false,
+      "Lopp": true,
+      "other_high": false
+    },
+    {
+      "height": 30178,
+      "lane": 5,
+      "counter": 123,
+      "in_range": false,
+      "incoming": 0,
+      "outgoing": 0,
+      "linked": false,
+      "Lopp": true,
+      "other_high": false
+    },
+    {
+      "height": 30250,
+      "lane": 4,
+      "counter": 195,
+      "in_range": false,
+      "incoming": 0,
+      "outgoing": 0,
+      "linked": false,
+      "Lopp": true,
+      "other_high": false
+    }
+  ],
+  "80": {
+    "Lopp": {
+      "n": 1331,
+      "out_of_range": 5,
+      "no_prior": 26,
+      "no_later": 30,
+      "lacking_either_in_range": 54,
+      "flagged": 59
+    },
+    "high": {
+      "n": 836,
+      "out_of_range": 0,
+      "no_prior": 13,
+      "no_later": 12,
+      "lacking_either_in_range": 25,
+      "flagged": 25
+    },
+    "others": {
+      "n": 3925,
+      "out_of_range": 3624,
+      "no_prior": 250,
+      "no_later": 242,
+      "lacking_either_in_range": 276,
+      "flagged": 3900
+    }
+  },
+  "check": {
+    "first_later_rising": {
+      "start": 30169,
+      "end": 30211,
+      "jump": 4,
+      "seconds": 19534,
+      "adjusted": 19489.6
+    },
+    "preceding_lane_label": {
+      "start": 30143,
+      "end": 30169,
+      "jump": 106,
+      "seconds": 12621,
+      "adjusted": 11444.4
+    },
+    "following_lane_label": {
+      "start": 30169,
+      "end": 30218,
+      "jump": 24,
+      "seconds": 23408,
+      "adjusted": 23141.6
+    },
+    "bypass": {
+      "start": 30247,
+      "end": 30256,
+      "jump": 10,
+      "seconds": 4994,
+      "adjusted": 4883.0
+    }
+  },
+  "in_pool": [
+    30169
+  ],
+  "in_sample_or_previous": [],
+  "diagonal": {
+    "n": 89,
+    "near": 9
+  }
+}

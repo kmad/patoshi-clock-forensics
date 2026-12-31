@@ -1,0 +1,38 @@
+{
+ "lopp": 1.834821462417468,
+ "grogan_high": 1.784316186014159,
+ "grogan_high_within_run": 1.784316186014159,
+ "grogan_high_med": 1.8637122541359579,
+ "grogan_high_med_within_run": 1.8637122541359579,
+ "lanes_floor_from_interrupts": 1.964327114741637,
+ "lane_estimate_over_lopp": 1.0281598521285584,
+ "lane_estimate_over_grogan_high": 1.0673573890034542,
+ "lane_estimate_over_grogan_high_med": 1.0208775027037233,
+ "lopp_truncated_mle": 1.8644773234145489,
+ "links_over_6x_mean": [
+  14,
+  9.273011892908848
+ ],
+ "difficulty1_bin_26919_32255": {
+  "lopp": 1.8358265066386523,
+  "grogan_high": 1.8212232791961196,
+  "grogan_high_med": 1.8494333913712986,
+  "lanes_truncated_mle": 1.8524173642213144,
+  "lanes_floor_from_interrupts": 1.9756752321831201,
+  "n_lopp": 1365.0,
+  "lane_estimated_miner_blocks": 1361.5353508656005,
+  "lane_estimate_se": 18.095492867733828
+ },
+ "predicted_interrupts_plus_missed_labels": 1.9103002455451799,
+ "lane_estimate_total": 3891.585040306594,
+ "lane_estimate_se": 39.694151426056465,
+ "n_labels": {
+  "lopp": 3785,
+  "grogan_high": 3646,
+  "grogan_high_med": 3812
+ },
+ "spearman_peer_rate_vs_lanes": [
+  0.0303030303030303,
+  0.9337729580941466
+ ]
+}

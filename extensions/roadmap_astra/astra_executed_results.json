@@ -1,0 +1,118 @@
+{
+  "miner_tx_ordering_and_fees_0_55000": {
+    "grogan_main_0_55000": {
+      "blocks": 22368,
+      "multiblocks": 243,
+      "ordinary": 1000,
+      "fees_sats": 249000000,
+      "fee_blocks": [
+        2817,
+        19863,
+        23079,
+        28507
+      ],
+      "at_least_two_ordinary": 46,
+      "informative": 36,
+      "informative_numeric_match": 36,
+      "informative_simple_sort": 28,
+      "informative_raw_byte_match": 9,
+      "numeric_misses": [],
+      "tx_below_015_fee": 396,
+      "tx_below_027_fee": 0,
+      "blocks_below_027_fee": [],
+      "next_block_spenders": 13,
+      "maturity120_spenders": 8
+    },
+    "patoshi_plus_spring": {
+      "blocks": 22388,
+      "multiblocks": 245,
+      "ordinary": 1002,
+      "fees_sats": 249000000,
+      "fee_blocks": [
+        2817,
+        19863,
+        23079,
+        28507
+      ],
+      "at_least_two_ordinary": 46,
+      "informative": 36,
+      "informative_numeric_match": 36,
+      "informative_simple_sort": 28,
+      "informative_raw_byte_match": 9,
+      "numeric_misses": [],
+      "tx_below_015_fee": 396,
+      "tx_below_027_fee": 0,
+      "blocks_below_027_fee": [],
+      "next_block_spenders": 13,
+      "maturity120_spenders": 8
+    },
+    "outside_5_lanes": {
+      "blocks": 26290,
+      "multiblocks": 852,
+      "ordinary": 3505,
+      "fees_sats": 134000000,
+      "fee_blocks": [
+        12983,
+        14047,
+        20770,
+        25468,
+        34402,
+        39318,
+        48890
+      ],
+      "at_least_two_ordinary": 224,
+      "informative": 171,
+      "informative_numeric_match": 171,
+      "informative_simple_sort": 150,
+      "informative_raw_byte_match": 71,
+      "numeric_misses": [],
+      "tx_below_015_fee": 1567,
+      "tx_below_027_fee": 0,
+      "blocks_below_027_fee": [],
+      "next_block_spenders": 48,
+      "maturity120_spenders": 37
+    },
+    "run_0704": {
+      "blocks": 91,
+      "multiblocks": 0,
+      "ordinary": 0,
+      "fees_sats": 0,
+      "fee_blocks": [],
+      "at_least_two_ordinary": 0,
+      "informative": 0,
+      "informative_numeric_match": 0,
+      "informative_simple_sort": 0,
+      "informative_raw_byte_match": 0,
+      "numeric_misses": [],
+      "tx_below_015_fee": 0,
+      "tx_below_027_fee": 0,
+      "blocks_below_027_fee": [],
+      "next_block_spenders": 0,
+      "maturity120_spenders": 0
+    }
+  },
+  "encoding_and_pubkey_70k": {
+    "non_standard_coinbase_scriptsig_count_1_70000": 0,
+    "non_standard_coinbase_scriptsig_samples": [],
+    "non_p2pk65_coinbase_spk_count_0_70000": 0,
+    "non_p2pk65_samples": [],
+    "reused_coinbase_pubkey_clusters_0_70000": 0,
+    "reused_pubkey_details": []
+  },
+  "wallet_vin_ordering_0_59571": {
+    "checks": {
+      "raw_last": 59571,
+      "headers": 59572,
+      "sqlite_ordinary": 4881,
+      "sqlite_input_refs": 16912,
+      "sqlite_rowid_order_matches": 4881
+    },
+    "pure_coinbase_spends_vin_ge_3": 552,
+    "exact_ascending_wire_txid_order": 188,
+    "exact_ascending_wire_pct": 34.06,
+    "exact_ascending_block_height_order": 47,
+    "pizza_tx_present": true,
+    "pizza_tx_vin_len": 131,
+    "pizza_tx_exact_ascending_wire_order": false
+  }
+}

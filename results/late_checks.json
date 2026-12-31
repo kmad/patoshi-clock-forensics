@@ -1,0 +1,50 @@
+{
+  "circular": {
+    "mean": 256.0884088408841,
+    "std": 6.358429650568446,
+    "max": 278,
+    "n_movable": 363,
+    "draws": 9999,
+    "at_least_observed": 0
+  },
+  "same_count": {
+    "mean": 325.1013101310131,
+    "std": 4.223863324714349,
+    "max": 340,
+    "n_movable": 327,
+    "draws": 9999,
+    "at_least_observed": 0
+  },
+  "later": {
+    "n": 15684,
+    "observed": 1196,
+    "expected": 1196.59423828125,
+    "upper_share": 0.0038306043734114177
+  },
+  "cohorts": [
+    {
+      "group": "time_blind",
+      "n": 371,
+      "spent_by_59571": 2,
+      "gpoet_yes": 170
+    },
+    {
+      "group": "with_timing",
+      "n": 368,
+      "spent_by_59571": 0,
+      "gpoet_yes": 170
+    },
+    {
+      "group": "same_lanes_others",
+      "n": 285,
+      "spent_by_59571": 147,
+      "gpoet_yes": 1
+    },
+    {
+      "group": "other_lanes",
+      "n": 3664,
+      "spent_by_59571": 1907,
+      "gpoet_yes": 0
+    }
+  ]
+}

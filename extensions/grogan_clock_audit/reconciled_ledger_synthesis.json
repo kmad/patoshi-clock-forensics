@@ -1,0 +1,293 @@
+{
+  "spend_blind_floor_mono_sanitizer_2000_49973": {
+    "post2000_pre50000_grogan_main_n": 20395,
+    "flagged_dropped_n": 12,
+    "flagged_spent_2026_n": 6,
+    "flagged_grade_C_external_n": 6,
+    "flagged_precision_spent_pct": 50.0,
+    "retained_n": 20383,
+    "retained_spent_2026_n": 22,
+    "fisher_exact_enrichment_p": 3.465868932856113e-15,
+    "flagged_blocks": [
+      {
+        "height": 2129,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 2,
+        "extraNonce": 18,
+        "hdr79": 138,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      },
+      {
+        "height": 2179,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 0,
+        "extraNonce": 11,
+        "hdr79": 97,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      },
+      {
+        "height": 17904,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 4,
+        "extraNonce": 113,
+        "hdr79": 4,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 16
+      },
+      {
+        "height": 20448,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 4,
+        "extraNonce": 18,
+        "hdr79": 3,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 62
+      },
+      {
+        "height": 24504,
+        "grogan_label": "PATOSHI_MED",
+        "lane": 3,
+        "extraNonce": 911,
+        "hdr79": 3,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 32
+      },
+      {
+        "height": 25594,
+        "grogan_label": "PATOSHI_MED",
+        "lane": 3,
+        "extraNonce": 171,
+        "hdr79": 4,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 67
+      },
+      {
+        "height": 25655,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 2,
+        "extraNonce": 10,
+        "hdr79": 80,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      },
+      {
+        "height": 25658,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 3,
+        "extraNonce": 25,
+        "hdr79": 126,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      },
+      {
+        "height": 26253,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 0,
+        "extraNonce": 52,
+        "hdr79": 70,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 16
+      },
+      {
+        "height": 26679,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 0,
+        "extraNonce": 303,
+        "hdr79": 4,
+        "spent_2026": true,
+        "spend_grade": "C",
+        "co_outside_five_slots": 14
+      },
+      {
+        "height": 26819,
+        "grogan_label": "PATOSHI_HIGH",
+        "lane": 0,
+        "extraNonce": 6,
+        "hdr79": 251,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      },
+      {
+        "height": 48441,
+        "grogan_label": "PATOSHI_MED",
+        "lane": 2,
+        "extraNonce": 1819,
+        "hdr79": 31,
+        "spent_2026": false,
+        "spend_grade": "unspent",
+        "co_outside_five_slots": 0
+      }
+    ],
+    "edge_ceiling_nonanchor_outliers": [
+      {
+        "height": 19113,
+        "edge_type": "lead_ceiling",
+        "residual_s": 4912.7,
+        "spent_2026": false,
+        "spend_grade": "unspent"
+      }
+    ],
+    "singleton_lowbyte_runs": []
+  },
+  "reconciliation_deltas_from_grogan_22368": {
+    "double_helix_restored_strict_45": [
+      1403,
+      1404,
+      1410,
+      1431,
+      1433,
+      1449,
+      1450,
+      1481,
+      1482,
+      1517,
+      1529,
+      1530,
+      1537,
+      1544,
+      1545,
+      1554,
+      1581,
+      1588,
+      1596,
+      1626,
+      1641,
+      1655,
+      1658,
+      1666,
+      1670,
+      1676,
+      1681,
+      1694,
+      1710,
+      1712,
+      1718,
+      1727,
+      1795,
+      1812,
+      1819,
+      1824,
+      1840,
+      1850,
+      1852,
+      1854,
+      1862,
+      1866,
+      1867,
+      1877,
+      1902,
+      1910
+    ],
+    "double_helix_restored_46th_window_miss": [],
+    "spring_2010_added_20": [
+      50882,
+      50883,
+      50958,
+      51418,
+      51997,
+      52002,
+      52013,
+      52082,
+      52230,
+      52690,
+      52749,
+      52878,
+      53042,
+      53101,
+      53186,
+      53299,
+      53409,
+      53804,
+      53927,
+      54048
+    ],
+    "spring_2010_removed_2": [
+      51323,
+      53003
+    ],
+    "floor_mono_removed_heights": [
+      2129,
+      2179,
+      17904,
+      20448,
+      24504,
+      25594,
+      25655,
+      25658,
+      26253,
+      26679,
+      26819,
+      48441
+    ],
+    "december_RUN0704_crossing_ambiguity_in_main": [
+      30243,
+      30247,
+      30256
+    ]
+  },
+  "ledger_comparison_2026_census": {
+    "bensig_lopp_21953": {
+      "mined_blocks": 21953,
+      "spent_blocks_2026": 35,
+      "spent_by_grade": {
+        "A": 6,
+        "B": 12,
+        "C": 17
+      },
+      "unspent_blocks_2026": 21918,
+      "unspent_fees_sat": 249000000,
+      "unspent_btc": "1095902.49000000"
+    },
+    "grogan_main_22368": {
+      "mined_blocks": 22368,
+      "spent_blocks_2026": 34,
+      "spent_by_grade": {
+        "A": 6,
+        "B": 14,
+        "C": 13,
+        "D": 1
+      },
+      "unspent_blocks_2026": 22334,
+      "unspent_fees_sat": 249000000,
+      "unspent_btc": "1116702.49000000"
+    },
+    "clock_and_2track_reconciled": {
+      "mined_blocks": 22420,
+      "spent_blocks_2026": 27,
+      "spent_by_grade": {
+        "A": 6,
+        "B": 14,
+        "C": 6,
+        "D": 1
+      },
+      "unspent_blocks_2026": 22393,
+      "unspent_fees_sat": 249000000,
+      "unspent_btc": "1119652.49000000"
+    },
+    "clock_and_2track_reconciled_plus_1795": {
+      "mined_blocks": 22420,
+      "spent_blocks_2026": 27,
+      "spent_by_grade": {
+        "A": 6,
+        "B": 14,
+        "C": 6,
+        "D": 1
+      },
+      "unspent_blocks_2026": 22393,
+      "unspent_fees_sat": 249000000,
+      "unspent_btc": "1119652.49000000"
+    }
+  }
+}

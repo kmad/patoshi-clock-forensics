@@ -1,0 +1,5 @@
+cohort,n_brackets,n_strata,ols_slope,ols_se,huber_slope,huber_se,huber_cluster_ci_lo,huber_cluster_ci_hi,huber_perm_p,trim5_slope,trim5_se
+Primary_ZeroPatTS_m_ge_2_500bin_m,2334,372,16.0829,3.4398,10.0292,2.249,5.045,15.349,0.0005,10.4937,2.0175
+Combined_m_ge_1_SleepArrival_500bin_m,3358,459,14.1676,2.5575,10.3793,1.7544,6.095,14.437,0.0005,11.5868,1.5442
+LabelFree_ZeroPatTS_hdr79ge64_m_ge_2_500bin_m,1226,266,19.6152,4.9911,12.1492,3.2465,4.85,18.811,0.003992,11.9749,2.9104
+PilotUpgrade_ZeroPatTS_m_ge_2_era_m,2393,38,14.1216,2.6194,10.5176,1.7355,7.034,18.32,0.001996,10.1343,1.539

@@ -1,0 +1,69 @@
+{
+  "n": 448,
+  "hashes": 367001600000,
+  "positive_hits": 45,
+  "cells": [
+    {
+      "jump": 5,
+      "offset": -12,
+      "n": 56,
+      "hits": 10,
+      "positive": 9
+    },
+    {
+      "jump": 5,
+      "offset": -11,
+      "n": 56,
+      "hits": 0,
+      "positive": 0
+    },
+    {
+      "jump": 6,
+      "offset": -12,
+      "n": 56,
+      "hits": 3,
+      "positive": 3
+    },
+    {
+      "jump": 6,
+      "offset": -11,
+      "n": 56,
+      "hits": 7,
+      "positive": 4
+    },
+    {
+      "jump": 7,
+      "offset": -12,
+      "n": 56,
+      "hits": 9,
+      "positive": 9
+    },
+    {
+      "jump": 7,
+      "offset": -11,
+      "n": 56,
+      "hits": 4,
+      "positive": 4
+    },
+    {
+      "jump": 8,
+      "offset": -12,
+      "n": 56,
+      "hits": 12,
+      "positive": 12
+    },
+    {
+      "jump": 8,
+      "offset": -11,
+      "n": 56,
+      "hits": 0,
+      "positive": 0
+    }
+  ],
+  "test": {
+    "observed": 21,
+    "tail": 13150242155745049536,
+    "total": 6140942214464815497216,
+    "p": 0.00214140464060548
+  }
+}

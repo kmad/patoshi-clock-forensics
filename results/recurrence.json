@@ -1,0 +1,12 @@
+{
+  "windows": 33884,
+  "flagged": {
+    "two": 0,
+    "five": 19
+  },
+  "flagged_with_lane1_gap": 0,
+  "L1_ratio_range": [
+    1.070250458155162,
+    1.2057416267942584
+  ]
+}

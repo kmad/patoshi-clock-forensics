@@ -1,0 +1,9 @@
+{
+  "prefixes": 2134,
+  "lanes": 10286,
+  "per_segment": 256,
+  "words": 7899648,
+  "winner_heights": 32255,
+  "winner_edge_checks": 96765,
+  "source_sha256": "d688da6e3a0e8280504d2d7352cc6151cac94a0fcc72125be038bd67a10d6dec"
+}

@@ -1,0 +1,281 @@
+{
+  "Lopp": {
+    "2000": {
+      "all_single_steps": 1946,
+      "used": 1939,
+      "two_or_more": 88,
+      "thirds": [
+        {
+          "n": 650,
+          "mean_count": 0.19846153846153847,
+          "solo": 100,
+          "nonce_millions": 66.2455602
+        },
+        {
+          "n": 666,
+          "mean_count": 0.31681681681681684,
+          "solo": 149,
+          "nonce_millions": 111.44564459060402
+        },
+        {
+          "n": 623,
+          "mean_count": 0.39807383627608345,
+          "solo": 151,
+          "nonce_millions": 168.940869602649
+        }
+      ],
+      "count": {
+        "n": 1939,
+        "informative": 1939,
+        "strata": 30,
+        "clusters": 30,
+        "slope": 0.0002814307228684282,
+        "ci": [
+          0.00020312363883915883,
+          0.00036652174581177814
+        ],
+        "r_within": 0.17021276758959863,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      },
+      "solo": {
+        "n": 400,
+        "informative": 399,
+        "strata": 30,
+        "clusters": 30,
+        "slope": 0.13510068299356753,
+        "ci": [
+          0.10348290507165256,
+          0.16691968074750768
+        ],
+        "r_within": 0.4561578312227506,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      }
+    },
+    "16566": {
+      "all_single_steps": 630,
+      "used": 629,
+      "two_or_more": 65,
+      "thirds": [
+        {
+          "n": 201,
+          "mean_count": 0.21393034825870647,
+          "solo": 29,
+          "nonce_millions": 95.61204327586206
+        },
+        {
+          "n": 217,
+          "mean_count": 0.4608294930875576,
+          "solo": 58,
+          "nonce_millions": 210.99498308620687
+        },
+        {
+          "n": 211,
+          "mean_count": 0.7061611374407583,
+          "solo": 53,
+          "nonce_millions": 307.4904356603774
+        }
+      ],
+      "count": {
+        "n": 629,
+        "informative": 629,
+        "strata": 16,
+        "clusters": 16,
+        "slope": 0.0003136950310157633,
+        "ci": [
+          0.0002605506354117689,
+          0.00037349929969326365
+        ],
+        "r_within": 0.27323917095228967,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      },
+      "solo": {
+        "n": 140,
+        "informative": 140,
+        "strata": 16,
+        "clusters": 16,
+        "slope": 0.12522113562373635,
+        "ci": [
+          0.0842365731823075,
+          0.1672424655861037
+        ],
+        "r_within": 0.420084260849506,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      }
+    }
+  },
+  "all_five_lanes": {
+    "2000": {
+      "all_single_steps": 1871,
+      "used": 1863,
+      "two_or_more": 61,
+      "thirds": [
+        {
+          "n": 634,
+          "mean_count": 0.16561514195583596,
+          "solo": 84,
+          "nonce_millions": 67.3329221904762
+        },
+        {
+          "n": 640,
+          "mean_count": 0.2640625,
+          "solo": 130,
+          "nonce_millions": 108.19948626153847
+        },
+        {
+          "n": 589,
+          "mean_count": 0.33446519524617996,
+          "solo": 130,
+          "nonce_millions": 161.0345786923077
+        }
+      ],
+      "count": {
+        "n": 1863,
+        "informative": 1863,
+        "strata": 30,
+        "clusters": 30,
+        "slope": 0.00023327149180004848,
+        "ci": [
+          0.00017059708871736687,
+          0.00030567317878958775
+        ],
+        "r_within": 0.1559424537466167,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      },
+      "solo": {
+        "n": 344,
+        "informative": 343,
+        "strata": 30,
+        "clusters": 30,
+        "slope": 0.1280059683336297,
+        "ci": [
+          0.09579904046208253,
+          0.1605010582719005
+        ],
+        "r_within": 0.42815219740625965,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      }
+    },
+    "16566": {
+      "all_single_steps": 590,
+      "used": 587,
+      "two_or_more": 40,
+      "thirds": [
+        {
+          "n": 196,
+          "mean_count": 0.17346938775510204,
+          "solo": 24,
+          "nonce_millions": 85.04321158333333
+        },
+        {
+          "n": 207,
+          "mean_count": 0.391304347826087,
+          "solo": 52,
+          "nonce_millions": 206.75379234615386
+        },
+        {
+          "n": 184,
+          "mean_count": 0.5054347826086957,
+          "solo": 44,
+          "nonce_millions": 311.10438484090906
+        }
+      ],
+      "count": {
+        "n": 587,
+        "informative": 587,
+        "strata": 16,
+        "clusters": 16,
+        "slope": 0.0002158089060673222,
+        "ci": [
+          0.00014923693159576228,
+          0.0002778975197956487
+        ],
+        "r_within": 0.22425337355755984,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      },
+      "solo": {
+        "n": 120,
+        "informative": 120,
+        "strata": 16,
+        "clusters": 16,
+        "slope": 0.13314689150485798,
+        "ci": [
+          0.08603381373991763,
+          0.17459640592807518
+        ],
+        "r_within": 0.4422720602162085,
+        "draws": 1999,
+        "exceed": 0,
+        "p": 0.0005
+      }
+    }
+  },
+  "eras": [
+    {
+      "lo": 2000,
+      "hi": 16563,
+      "n": 10750,
+      "step_below_height": 565,
+      "one_step": 1939,
+      "at_least_two_intervening": 88,
+      "both_high_and_large": 50
+    },
+    {
+      "lo": 16564,
+      "hi": 24230,
+      "n": 4823,
+      "step_below_height": 248,
+      "one_step": 629,
+      "at_least_two_intervening": 65,
+      "both_high_and_large": 31
+    },
+    {
+      "lo": 24231,
+      "hi": 26918,
+      "n": 714,
+      "step_below_height": 87,
+      "one_step": 52,
+      "at_least_two_intervening": 22,
+      "both_high_and_large": 8
+    },
+    {
+      "lo": 26919,
+      "hi": 49973,
+      "n": 3652,
+      "step_below_height": 521,
+      "one_step": 169,
+      "at_least_two_intervening": 120,
+      "both_high_and_large": 27
+    }
+  ],
+  "late_replay_power": {
+    "all": {
+      "n": 368,
+      "expected_hits": 2.9142019047867507,
+      "probability_no_hits": 0.05424730827608264
+    },
+    "usable": {
+      "n": 245,
+      "expected_hits": 1.937481442837452,
+      "probability_no_hits": 0.14406633253550516
+    },
+    "capped_80": {
+      "n": 101,
+      "expected_hits": 0.8303147615151829,
+      "probability_no_hits": 0.4359120563812609
+    }
+  }
+}

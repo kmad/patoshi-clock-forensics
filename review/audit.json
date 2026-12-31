@@ -1,0 +1,98 @@
+{
+  "primary": {
+    "records": 768,
+    "hashes": 629145600000,
+    "verified": 333,
+    "known": 256,
+    "hypothesis": 11,
+    "comparison": 46,
+    "nonempty": [
+      9,
+      40
+    ],
+    "exact": {
+      "difference": 35,
+      "numerator": 1921121770,
+      "denominator": 140737488355328,
+      "p": 1.365039118184086e-05
+    }
+  },
+  "replication": {
+    "records": 384,
+    "hashes": 251658240000,
+    "verified": 38,
+    "known": 0,
+    "hypothesis": 0,
+    "comparison": 38,
+    "nonempty": [
+      0,
+      35
+    ],
+    "exact": {
+      "difference": 38,
+      "numerator": 1,
+      "denominator": 34359738368,
+      "p": 2.9103830456733704e-11
+    }
+  },
+  "clock": {
+    "records": 448,
+    "hashes": 367001600000,
+    "verified": 45,
+    "known": 0,
+    "exact": {
+      "observed": 21,
+      "tail": 13150242155745049536,
+      "total": 6140942214464815497216,
+      "p": 0.00214140464060548
+    },
+    "cells": {
+      "5/-11": 0,
+      "5/-12": 10,
+      "6/-11": 7,
+      "6/-12": 3,
+      "7/-11": 4,
+      "7/-12": 9,
+      "8/-11": 0,
+      "8/-12": 12
+    }
+  },
+  "exploratory": {
+    "positive_heights": [
+      3297,
+      4758,
+      7858,
+      7880,
+      8343,
+      8537,
+      11550,
+      12848,
+      15913
+    ],
+    "positive_jumps": [
+      6,
+      7,
+      12,
+      27
+    ],
+    "occupancy": {
+      "n": 9,
+      "groups": 4,
+      "conditional_probability": 0.04459671500754335
+    },
+    "small_n": 144,
+    "small_hits": 0,
+    "small_control": 23
+  },
+  "ordering": {
+    "total": 20,
+    "lower_lane": 17,
+    "same_lane": 1,
+    "higher_lane": 2,
+    "lower_inner": 18,
+    "lower_position": 10,
+    "headers": 19,
+    "highest": 17,
+    "illustrative_exchangeability_tail": 0.00026702880859375
+  }
+}

@@ -1,0 +1,165 @@
+Known-header tests passed. [] MHz 19.902474254256237
+Remaining 534 of 534
+1 42.72
+12 85.48
+24 170.98
+36 256.71
+48 342.63
+60 429.15
+72 514.79
+84 600.93
+96 687.05
+108 772.71
+120 858.38
+132 945.17
+144 1030.99
+156 1116.84
+168 1203.5
+180 1292.05
+192 1378.24
+204 1465.11
+216 1551.67
+228 1638.26
+240 1725.26
+252 1811.5
+264 1898.11
+276 1984.61
+288 2071.05
+300 2157.04
+312 2243.15
+324 2329.53
+336 2416.64
+348 2503.46
+360 2589.77
+372 2675.13
+384 2760.5
+396 2846.05
+408 2931.47
+420 3016.59
+432 3101.35
+444 3186.11
+456 3270.7
+468 3355.36
+480 3441.0
+492 3525.72
+504 3610.38
+516 3695.01
+528 3779.58
+{
+  "prefixes": 534,
+  "hashes": 437452800000,
+  "positive_hits": 61,
+  "main": {
+    "n": 267,
+    "expected_each": 50.925431423820555,
+    "hits": [
+      9,
+      52
+    ],
+    "nonempty": [
+      9,
+      47
+    ],
+    "more_control": 44,
+    "more_early": 6,
+    "ties": 217,
+    "paired": {
+      "difference": 43,
+      "numerator": 10362515,
+      "denominator": 1125899906842624,
+      "p": 9.203762196818843e-09
+    }
+  },
+  "short": {
+    "n": 151,
+    "expected_each": 28.800524887628853,
+    "hits": [
+      2,
+      24
+    ],
+    "nonempty": [
+      2,
+      22
+    ],
+    "more_control": 21,
+    "more_early": 1,
+    "ties": 129,
+    "paired": {
+      "difference": 22,
+      "numerator": 21,
+      "denominator": 4194304,
+      "p": 5.0067901611328125e-06
+    }
+  },
+  "short_null": {
+    "gate": true,
+    "least_expected": 12.016113032586873,
+    "upper_p": 0.0005151775605442204
+  },
+  "any_track": {
+    "all": {
+      "n": 267,
+      "components": 21,
+      "min_per_track": 121,
+      "max_per_track": 146,
+      "maximum_p": 0.02093505859375,
+      "numerator": 343,
+      "denominator": 16384,
+      "active_orientations": 2097152,
+      "distinct_statistics": 304
+    },
+    "short": {
+      "n": 151,
+      "components": 21,
+      "min_per_track": 63,
+      "max_per_track": 88,
+      "maximum_p": 0.0546875,
+      "numerator": 7,
+      "denominator": 128,
+      "active_orientations": 2097152,
+      "distinct_statistics": 40
+    }
+  },
+  "adjacent": {
+    "n": 53,
+    "expected_each": 10.10879350360483,
+    "hits": [
+      0,
+      10
+    ],
+    "nonempty": [
+      0,
+      10
+    ],
+    "more_control": 10,
+    "more_early": 0,
+    "ties": 43,
+    "paired": {
+      "difference": 10,
+      "numerator": 1,
+      "denominator": 1024,
+      "p": 0.0009765625
+    }
+  },
+  "interleaved": {
+    "n": 214,
+    "expected_each": 40.816637920215726,
+    "hits": [
+      9,
+      42
+    ],
+    "nonempty": [
+      9,
+      37
+    ],
+    "more_control": 34,
+    "more_early": 6,
+    "ties": 174,
+    "paired": {
+      "difference": 33,
+      "numerator": 2311328,
+      "denominator": 1099511627776,
+      "p": 2.1021405700594187e-06
+    }
+  }
+}
