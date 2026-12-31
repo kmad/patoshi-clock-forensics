@@ -4,18 +4,6 @@ Note: this has been 'rushed' out due to the postings yesterday ([Dec 29](https:/
 
 -------
 
-Code, data, and `2,169` Difficulty-1 block-header witnesses covering the `11.11-second` clock inside the Patoshi miner, `4.79 trillion` counterfactual SHA-256d hashes, proof that Patoshi upgraded from Bitcoin `v0.1` to `v0.2`, the C++ wallet mechanics behind the May 2010 `0xff` spends, and a timing audit of Conor Grogan's [`satoshi-bitcoin-ledger`](https://github.com/jconorgrogan/satoshi-bitcoin-ledger).
-
-*Scope note: Everything here comes from public Bitcoin blocks (`2009–2017`) and archived Bitcoin C++ source (`v0.1.0–v0.3.0`). "Patoshi" refers strictly to the software, hardware, timing, and wallet behavior visible on-chain — it does not prove legal identity, how many people ran it, or who holds any private keys today.*
-
-```sh
-# Re-hash all 2,169 SHA-256d witnesses and verify all frozen manifests in ~1 second
-# (Python 3 standard library only — no downloads or external packages needed):
-python3 scripts/verify_all.py
-```
-
----
-
 ## Plain-English Overview
 
 ### The Two Counters Inside Every Early Bitcoin Block
@@ -179,6 +167,20 @@ python3 -B extensions/timer_statistical_proofs/run_timer_proofs.py
 python3 -B extensions/grogan_clock_audit/audit_grogan_clock.py
 python3 -B extensions/lane_transitions_and_december/audit_lanes_and_december.py
 ```
+
+
+
+Code, data, and `2,169` Difficulty-1 block-header witnesses covering the `11.11-second` clock inside the Patoshi miner, `4.79 trillion` counterfactual SHA-256d hashes, proof that Patoshi upgraded from Bitcoin `v0.1` to `v0.2`, the C++ wallet mechanics behind the May 2010 `0xff` spends, and a timing audit of Conor Grogan's [`satoshi-bitcoin-ledger`](https://github.com/jconorgrogan/satoshi-bitcoin-ledger).
+
+*Scope note: Everything here comes from public Bitcoin blocks (`2009–2017`) and archived Bitcoin C++ source (`v0.1.0–v0.3.0`). "Patoshi" refers strictly to the software, hardware, timing, and wallet behavior visible on-chain — it does not prove legal identity, how many people ran it, or who holds any private keys today.*
+
+```sh
+# Re-hash all 2,169 SHA-256d witnesses and verify all frozen manifests in ~1 second
+# (Python 3 standard library only — no downloads or external packages needed):
+python3 scripts/verify_all.py
+```
+
+---
 
 ### Repository Map
 
