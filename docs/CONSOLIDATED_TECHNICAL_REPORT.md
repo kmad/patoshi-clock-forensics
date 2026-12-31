@@ -86,4 +86,4 @@ Full telemetry, exact p-values, and witness headers live in [REPORT.md](../exten
 - **Grogan Clock Audit & Reconciled Balance:** [audit_grogan_clock.py](../extensions/grogan_clock_audit/audit_grogan_clock.py) · [reconcile_ledger_with_clock.py](../extensions/grogan_clock_audit/reconcile_ledger_with_clock.py)
 - **May 2010 `SelectCoins` BDB Proof:** [REPORT.md](../extensions/may2010_coin_selection/REPORT.md) · [audit_may2010.py](../extensions/may2010_coin_selection/audit_may2010.py)
 - **Duty-Cycle Physics & Worker Step-Down Theorems:** [README.md](../extensions/duty_cycle_physics/README.md) · [README.md](../extensions/next_frontier_pilots/README.md)
-- **Prior-Work Lineage Matrix & Recoverable Runbook:** [PRIOR_WORK_AUDIT.md](../extensions/prior_work_matrix/PRIOR_WORK_AUDIT.md) · [TODO_AND_RECOVERY.md](../README.md#5-repository-organization--quick-start)
+- **Prior-Work Lineage Matrix & Recoverable Runbook:** [PRIOR_WORK_AUDIT.md](../extensions/prior_work_matrix/PRIOR_WORK_AUDIT.md) · [TODO_AND_RECOVERY.md](../README.md#reproduce--verify)
