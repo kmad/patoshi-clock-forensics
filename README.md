@@ -1,5 +1,9 @@
 # The Eleven-Second Clock in Bitcoin's First Year
 
+Note: this has been 'rushed' out due to the postings yesterday ([Dec 29](https://github.com/jconorgrogan/satoshi-bitcoin-ledger)) and today ([Dec 30](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)) regarding the same topic; while much of the below has been validated, I haven't had time to 'deslop' the explanations. Please, point your agent to the repo to confirm!
+
+-------
+
 Code, data, and `2,169` Difficulty-1 block-header witnesses covering the `11.11-second` clock inside the Patoshi miner, `4.79 trillion` counterfactual SHA-256d hashes, proof that Patoshi upgraded from Bitcoin `v0.1` to `v0.2`, the C++ wallet mechanics behind the May 2010 `0xff` spends, and a timing audit of Conor Grogan's [`satoshi-bitcoin-ledger`](https://github.com/jconorgrogan/satoshi-bitcoin-ledger).
 
 *Scope note: Everything here comes from public Bitcoin blocks (`2009–2017`) and archived Bitcoin C++ source (`v0.1.0–v0.3.0`). "Patoshi" refers strictly to the software, hardware, timing, and wallet behavior visible on-chain — it does not prove legal identity, how many people ran it, or who holds any private keys today.*
